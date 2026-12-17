@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="vi" data-bg="paper"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" id="metaTheme" content="#eaf3fc"><script>try{var __ok=["paper", "sky", "pastel", "galaxy", "nebula", "starry", "meteor", "aurora", "matrix", "carbon"],__b=localStorage.getItem("studyhub_bg_v1");document.documentElement.setAttribute("data-bg",__ok.indexOf(__b)>-1?__b:"paper")}catch(e){}</script>
+<title>StudyHub • Ôn thi Nhập môn CNTT</title>
+<style>
+:root{--ink:#18324b;--muted:#71869b;--blue:#2878e8;--cyan:#38c6d8;--green:#16a36a;--bg:#f2f8ff;--line:#e3edf7;--shadow:0 16px 45px #2d6ba012}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 5% 0%,#dff5ff 0,transparent 30%),radial-gradient(circle at 95% 10%,#e9e6ff 0,transparent 28%),var(--bg);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink)}
+header{padding:18px max(20px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:20px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#2878e8,#38c6d8);display:grid;place-items:center;color:white;font-size:22px;box-shadow:0 8px 20px #2878e844}.tag{font-size:12px;color:#2474d9;background:#e4f2ff;padding:8px 13px;border-radius:30px;font-weight:800}
+main{max-width:1120px;margin:20px auto 70px;padding:0 20px}.hero{background:linear-gradient(120deg,#2379e9,#31bfd2);border-radius:28px;padding:38px;color:white;position:relative;overflow:hidden;box-shadow:0 18px 45px #2878e82b}.hero:after{content:"✦";position:absolute;right:7%;top:-35px;font-size:210px;color:#ffffff20}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:0 0 12px;max-width:620px}.hero p{font-size:16px;line-height:1.6;max-width:620px;color:#effaff;margin:0}.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.stat{background:#ffffff24;border:1px solid #ffffff42;border-radius:14px;padding:10px 15px;font-weight:750}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}.action{border:1px solid var(--line);border-radius:24px;background:#fff;padding:26px;box-shadow:var(--shadow);cursor:pointer;transition:.2s;min-height:190px}.action:hover{transform:translateY(-4px);box-shadow:0 20px 45px #2878e81c}.action .emoji{font-size:32px}.action h2{margin:14px 0 7px;font-size:23px}.action p{color:var(--muted);line-height:1.55;margin:0}.pill{display:inline-block;margin-top:17px;padding:9px 15px;border-radius:12px;background:#eaf4ff;color:#2474d9;font-weight:850}.action.exam .pill{background:#e7f9f1;color:#138b5a}
+.section{display:none}.section.active{display:block}.topline{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:26px 0 18px;flex-wrap:wrap}.topline h2{margin:0;font-size:28px}.btn{border:0;border-radius:12px;padding:11px 16px;font-weight:800;cursor:pointer;background:#eaf3fc;color:#2369bd}.btn.primary{background:linear-gradient(110deg,#2878e8,#36bfd0);color:white}.btn:disabled{opacity:.45;cursor:not-allowed}.paper{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;margin:14px 0;box-shadow:var(--shadow)}.qhead{display:flex;gap:12px;align-items:flex-start}.qnum{flex:none;background:#eaf4ff;color:#2474d9;border-radius:10px;padding:7px 10px;font-weight:900}.qtitle{font-size:17px;line-height:1.55;font-weight:750}.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:17px 0 0 48px}.opt{border:1px solid #e2ebf4;border-radius:13px;padding:12px;text-align:left;background:#fbfdff;color:#28445d;line-height:1.45}.opt b{color:#2878e8;margin-right:7px}.opt.correct{background:#e5f8ee;border:1.5px solid #29b477;color:#126c48}.opt.wrong{background:#fff0f0;border:1px solid #efaaaa}.explain{margin:12px 0 0 48px;color:#14845a;font-size:13px;font-weight:800}.answers{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}.answergrid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:14px}.answercell{background:#eef8f2;color:#168457;border-radius:9px;padding:9px;text-align:center;font-size:13px;font-weight:850}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.toolbar input{border:1px solid var(--line);padding:12px 14px;border-radius:12px;min-width:220px;font:inherit}.timer{font-size:20px;font-weight:950;color:#e47b24;background:#fff3e5;padding:10px 15px;border-radius:12px}.progress{height:9px;background:#e9f1f8;border-radius:10px;overflow:hidden;margin:14px 0}.progress>i{display:block;height:100%;background:linear-gradient(90deg,#2878e8,#39c6d3);width:0}.examopt{display:block;width:100%;text-align:left;margin:9px 0;border:1px solid var(--line);background:#fbfdff;padding:13px;border-radius:12px;color:var(--ink);cursor:pointer}.examopt.selected{border:2px solid #3286e9;background:#edf6ff}.examnav{display:flex;justify-content:space-between;gap:12px;margin-top:18px}.result{text-align:center;padding:35px}.score{font-size:54px;font-weight:950;color:#159c67}.muted{color:var(--muted)}.foot{text-align:center;color:#8ba0b4;font-size:12px;margin-top:30px}
+@media(max-width:700px){.cards{grid-template-columns:1fr}.hero{padding:28px 22px}.opts{grid-template-columns:1fr;margin-left:0}.explain{margin-left:0}.answergrid{grid-template-columns:repeat(5,1fr)}header{padding:14px 18px}.paper{padding:16px}}
+</style>
+<style>
+html{scroll-behavior:auto}
+header{min-height:76px}
+.brand{letter-spacing:-.4px}
+.brand .logo{font-size:0;font-weight:900;position:relative}
+.brand .logo:before{content:"";position:absolute;width:15px;height:17px;border:2px solid #fff;border-radius:3px 3px 5px 5px;transform:skewY(-8deg);left:10px;top:10px}
+.brand .logo:after{content:"";position:absolute;width:8px;height:2px;background:#fff;left:17px;top:17px;box-shadow:0 5px 0 #fff}
+.home-cards{max-width:900px;margin:clamp(70px,15vh,155px) auto 0;gap:26px}
+.home-action{appearance:none;-webkit-appearance:none;display:flex;flex-direction:column;align-items:flex-start;text-align:left;width:100%;min-height:270px;padding:32px;border:1px solid #dce9f6;border-radius:25px;position:relative;overflow:hidden;font:inherit;color:var(--ink);background:rgba(255,255,255,.96);cursor:pointer;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.home-action:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,#2878e8,#38c6d8)}
+.home-action.exam:before{background:linear-gradient(90deg,#12a36c,#43cba0)}
+.home-action:hover{transform:translateY(-6px);border-color:#a9cbed;box-shadow:0 24px 55px rgba(40,120,232,.16)}
+.home-action:active{transform:translateY(-1px) scale(.99)}
+.home-action:focus-visible,.btn:focus-visible,.examopt:focus-visible{outline:3px solid #75b9ff;outline-offset:3px}
+.action-topline{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#e7f2ff,#e5faff);margin-bottom:23px;position:relative}
+.action-topline:after{content:"";position:absolute;width:13px;height:17px;left:14px;top:11px;border:2px solid #2878e8;border-radius:2px}
+.home-action.exam .action-topline{background:linear-gradient(135deg,#e4f8ee,#e4fbf5)}
+.home-action.exam .action-topline:after{border-color:#159b68;width:15px;height:15px;border-radius:50%;left:13px;top:12px}
+.action-title{font-size:25px;font-weight:900;letter-spacing:-.5px;margin-bottom:10px}
+.action-desc{font-size:14px;line-height:1.7;color:var(--muted);max-width:390px}
+.home-action .pill{margin-top:auto;padding:11px 16px;border-radius:12px;display:inline-flex;align-items:center;gap:14px;transition:gap .2s,filter .2s}
+.home-action:hover .pill{gap:20px;filter:brightness(.98)}
+.topline{position:relative}
+.lobby-btn{margin-left:auto;white-space:nowrap;box-shadow:0 5px 15px #2d6ba012}
+.exam-top-actions{display:flex;align-items:center;gap:12px;margin-left:auto}
+.exam-topline .lobby-btn{margin-left:0}
+#reviewList{padding-bottom:30px}
+.drag-scrollbar{display:none;position:fixed;right:3px;top:112px;bottom:18px;width:19px;z-index:500;border-radius:20px;background:rgba(40,120,232,.10);touch-action:none;user-select:none;cursor:ns-resize}
+.drag-scrollbar.visible{display:block}
+.drag-scrollbar-thumb{position:absolute;left:5px;top:0;width:9px;min-height:38px;border-radius:20px;background:linear-gradient(180deg,#2878e8,#38c6d8);box-shadow:0 2px 9px rgba(40,120,232,.28);pointer-events:none;touch-action:none}
+.drag-scrollbar:hover .drag-scrollbar-thumb{width:11px;left:4px;background:linear-gradient(180deg,#1765d0,#22aabd)}
+.drag-scrollbar-thumb:focus-visible{outline:3px solid #75b9ff;outline-offset:2px}
+.confirm-layer{position:fixed;inset:0;background:rgba(16,39,64,.48);backdrop-filter:blur(4px);z-index:2000;display:none;align-items:center;justify-content:center;padding:18px}
+.confirm-layer.visible{display:flex}
+.confirm-panel{width:min(100%,420px);background:#fff;border:1px solid #e2ebf4;border-radius:22px;padding:27px;box-shadow:0 25px 75px rgba(19,55,91,.25);animation:confirmPop .18s ease-out}
+.confirm-panel .eyebrow{font-size:11px;letter-spacing:1.4px;font-weight:900;color:#2878e8;margin-bottom:10px}
+.confirm-panel h3{font-size:23px;margin:0 0 9px;color:#18324b}
+.confirm-panel p{font-size:14px;line-height:1.65;color:#71869b;margin:0}
+.confirm-panel .confirm-buttons{display:flex;justify-content:flex-end;gap:10px;margin-top:23px}
+.confirm-panel .confirm-buttons button{min-width:112px}
+.result-mark{font-size:11px;letter-spacing:1.5px;font-weight:900;color:#2878e8}
+.picked-label{display:inline-block;margin:0 0 7px;padding:4px 8px;border-radius:6px;background:#dcecff;color:#205fa9;font-size:10px;font-weight:950;letter-spacing:.55px}.opt.unanswered-reveal{background:#fff0f0;border:1px solid #efaaaa;color:#a83232}
+.opt.wrong{background:#fff0f0;border:1.5px solid #e66b6b;color:#a83232}
+@keyframes confirmPop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:700px){.home-cards{margin-top:42px}.home-action{min-height:225px;padding:24px}.action-title{font-size:22px}.exam-topline{align-items:flex-start}.exam-top-actions{flex-wrap:wrap;justify-content:flex-end}.drag-scrollbar{right:2px;top:100px;bottom:12px;width:12px}.confirm-panel{padding:23px}}
+@media(prefers-reduced-motion:reduce){.home-action,.drag-scrollbar-thumb{transition:none}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style id="pro-ui">
+:root{--font:"Be Vietnam Pro",Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--r:16px;--line:#e4ecf5;--ink:#16304a;--muted:#667b90;--shadow:0 1px 2px rgba(22,48,74,.05),0 8px 24px rgba(40,100,170,.07)}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font);font-size:16px;line-height:1.6;color:var(--ink);-webkit-font-smoothing:antialiased}
+button,input{font-family:inherit;font-size:inherit;line-height:inherit;color:inherit}
+h2,h3{letter-spacing:-.01em;line-height:1.3}
+/* header */
+header{position:sticky;top:0;z-index:100;min-height:68px;padding:12px max(20px,calc((100% - 1120px)/2));background:rgba(242,248,255,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(214,228,243,.7)}
+.brand{font-size:19px;font-weight:800;gap:12px}.logo{width:38px;height:38px;border-radius:12px}
+main{margin-top:8px}
+/* buttons: một cỡ chữ, một chiều cao, không bị kéo giãn */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:none;width:auto;min-height:44px;padding:0 20px;border:1px solid transparent;border-radius:12px;font-size:15px;font-weight:600;line-height:1;white-space:nowrap;background:#fff;color:#245f9f;border-color:#d6e4f3;box-shadow:0 1px 2px rgba(22,48,74,.05);transition:background .15s,border-color .15s,box-shadow .15s,transform .1s}
+.btn:hover:not(:disabled){background:#f1f7fe;border-color:#bcd5ee}
+.btn:active:not(:disabled){transform:scale(.98)}
+.btn.primary{background:linear-gradient(135deg,#2878e8,#2fb4d4);color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(40,120,232,.28)}
+.btn.primary:hover:not(:disabled){background:linear-gradient(135deg,#226bd3,#28a3c1);box-shadow:0 8px 20px rgba(40,120,232,.34)}
+.btn:disabled{opacity:.45;box-shadow:none}
+.lobby-btn{margin-left:auto}
+/* tiêu đề các trang */
+.topline{margin:28px 0 18px}.topline h2{font-size:26px;font-weight:800}
+/* trang chủ */
+.home-action{border-radius:22px;box-shadow:var(--shadow);min-height:250px}
+.action-title{font-size:23px;font-weight:800;letter-spacing:-.01em}
+.action-desc{font-size:15px;line-height:1.65}
+.home-action .pill{min-height:44px;padding:0 18px;font-size:15px;font-weight:600;line-height:1}
+.foot{font-size:13px}
+/* thanh công cụ + ô tìm kiếm */
+.toolbar{gap:12px}
+.toolbar input{flex:1 1 260px;max-width:460px;min-height:46px;padding:0 16px;font-size:15px;border:1px solid #d6e4f3;border-radius:12px;background:#fff;outline:none;transition:border-color .15s,box-shadow .15s}
+.toolbar input:focus{border-color:#2878e8;box-shadow:0 0 0 4px rgba(40,120,232,.14)}
+#reviewCount{font-size:14px}
+/* thẻ câu hỏi */
+.paper{border-radius:var(--r);padding:22px 24px;margin:14px 0;border:1px solid var(--line);box-shadow:var(--shadow)}
+.qhead{gap:14px;align-items:flex-start}
+.qnum{flex:none;min-width:64px;text-align:center;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;line-height:1.4;background:#e8f2ff;color:#1f6ad0;white-space:nowrap}
+.qtitle{font-size:17px;font-weight:600;line-height:1.6;padding-top:1px}
+.opts{gap:10px;margin:18px 0 0}
+#examQuestion .qhead+div{margin:20px 0 0!important}
+/* các phương án */
+.opt,.examopt{display:flex;align-items:flex-start;gap:12px;width:100%;min-height:52px;margin:0;padding:12px 14px;text-align:left;font-size:15px;font-weight:500;line-height:1.55;border:1.5px solid #e1eaf4;border-radius:12px;background:#fff;color:#24405a}
+.opt b,.examopt b{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;margin:0;border-radius:8px;background:#eef4fb;color:#2467b8;font-size:13px;font-weight:700;line-height:1}
+.examopt{margin:10px 0;cursor:pointer;transition:border-color .15s,background .15s,box-shadow .15s}
+.examopt:hover{border-color:#9cc3ee;background:#f7fbff}
+.examopt.selected{border:1.5px solid #2878e8;background:#eef6ff;box-shadow:0 0 0 3px rgba(40,120,232,.12)}
+.examopt.selected b{background:#2878e8;color:#fff}
+.opt.correct{background:#ecfaf3;border:1.5px solid #34b27c;color:#0f6a46}
+.opt.correct b{background:#34b27c;color:#fff}
+.opt.wrong,.opt.unanswered-reveal{background:#fff3f3;border:1.5px solid #e88080;color:#9b2f2f}
+.opt.wrong b{background:#e25c5c;color:#fff}
+.picked-label{order:3;margin:2px 0 0 auto;padding:3px 8px;font-size:10.5px;font-weight:700;letter-spacing:.3px;white-space:nowrap;align-self:flex-start;border-radius:6px}
+.explain{margin:14px 0 0;display:inline-block;padding:6px 12px;border-radius:8px;background:#ecfaf3;color:#12805a;font-size:13.5px;font-weight:600}
+/* thi thử */
+.exam-top-actions{gap:12px}
+.timer{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;color:#c8651a;background:#fff3e6;border:1px solid #fbdcb8}
+#examMeta{font-size:14px;font-weight:500}
+.progress{height:8px;border-radius:99px}
+.progress>i{border-radius:99px;transition:width .25s ease}
+.examnav{align-items:center;margin-top:20px}
+.examnav .toolbar{flex:none;gap:10px;flex-wrap:nowrap}
+/* kết quả */
+.result{padding:36px 24px}.result h2{margin:6px 0 4px;font-size:24px;font-weight:800}
+.result-mark{font-size:12px;font-weight:700;letter-spacing:.14em}
+.score{font-size:56px;font-weight:800;line-height:1.2;margin:6px 0}
+.result .btn{margin:6px 4px 0}
+/* bảng đáp án */
+.answers{border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow)}
+.answers h3{margin:0 0 4px;font-size:18px;font-weight:700}
+.answergrid{grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+.answercell{padding:9px 6px;border-radius:10px;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;background:#eefaf4;border:1px solid #d3f0e1}
+/* hộp xác nhận */
+.confirm-panel{border-radius:20px}.confirm-panel h3{font-size:21px;font-weight:700}.confirm-panel p{font-size:15px}.confirm-panel .eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em}
+.confirm-panel .confirm-buttons .btn{min-width:120px}
+@media(max-width:700px){
+ body{font-size:15.5px}
+ header{padding:10px 16px;min-height:60px}
+ main{padding:0 14px}
+ .topline h2{font-size:22px}
+ .paper,.answers{padding:16px}
+ .qhead{gap:10px}.qtitle{font-size:16px}
+ .opts{grid-template-columns:1fr;margin:14px 0 0}
+ .opt,.examopt{padding:11px 12px;font-size:15px}
+ .picked-label{display:none}
+ .examnav{flex-direction:row;gap:8px}.examnav>.btn{padding:0 14px}.examnav .toolbar{gap:8px}
+ .examnav .btn{font-size:14px;padding:0 13px}
+ .exam-topline{gap:10px}.timer{font-size:16px;padding:0 12px}
+ .score{font-size:46px}
+ .answergrid{grid-template-columns:repeat(auto-fill,minmax(72px,1fr))}
+}
+</style>
+<style id="tech-bg">
+body{color:var(--ink);background:
+ url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22 viewBox=%220 0 300 300%22 fill=%22none%22 stroke=%22%234fc3ff%22 stroke-width=%221.6%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%0A%3Cg opacity=%22.28%22%3E%3Cpath d=%22M0 60h70l14 14h50M134 74v40h60M194 114l12 12h94%22/%3E%3Cpath d=%22M40 300v-70l16-16h60M116 214v-34h70l12-12h102%22/%3E%3Cpath d=%22M230 0v36l12 12h58M60 0v22%22/%3E%3C/g%3E%0A%3Cg opacity=%22.4%22%3E%3Ccircle cx=%2270%22 cy=%2260%22 r=%223.5%22/%3E%3Ccircle cx=%22194%22 cy=%22114%22 r=%223.5%22/%3E%3Ccircle cx=%22116%22 cy=%22214%22 r=%223.5%22/%3E%3Ccircle cx=%22230%22 cy=%2236%22 r=%223.5%22/%3E%3Ccircle cx=%2240%22 cy=%22230%22 r=%223.5%22/%3E%3C/g%3E%0A%3Cg opacity=%22.3%22%3E%3Crect x=%22206%22 y=%22196%22 width=%2246%22 height=%2246%22 rx=%226%22/%3E%3Crect x=%22218%22 y=%22208%22 width=%2222%22 height=%2222%22 rx=%223%22/%3E%3Cpath d=%22M214 196v-9M229 196v-9M244 196v-9M214 242v9M229 242v9M244 242v9M206 208h-9M206 223h-9M206 238h-9M252 208h9M252 223h9M252 238h9%22/%3E%3C/g%3E%0A%3Cg fill=%22%234fc3ff%22 stroke=%22none%22 font-family=%22Consolas,Menlo,monospace%22 font-size=%2215%22 font-weight=%22700%22%3E%0A%3Ctext x=%2220%22 y=%22130%22 opacity=%22.2%22%3E0110 1001%3C/text%3E%3Ctext x=%22150%22 y=%2230%22 opacity=%22.2%22%3E%26lt;/%26gt;%3C/text%3E%3Ctext x=%22214%22 y=%22170%22 opacity=%22.18%22%3E%7B %7D%3C/text%3E%3Ctext x=%2224%22 y=%22270%22 opacity=%22.2%22%3E%26gt;_%3C/text%3E%3Ctext x=%22130%22 y=%22290%22 opacity=%22.16%22%3E1011 0%3C/text%3E%3Ctext x=%22100%22 y=%22150%22 opacity=%22.14%22%3E01%3C/text%3E%0A%3C/g%3E%3C/svg%3E") 0 0/300px 300px,
+ linear-gradient(rgba(80,170,255,.055) 1px,transparent 1px) 0 0/48px 48px,
+ linear-gradient(90deg,rgba(80,170,255,.055) 1px,transparent 1px) 0 0/48px 48px,
+ radial-gradient(900px 560px at 0% 0%,rgba(0,190,255,.30),transparent 62%),
+ radial-gradient(800px 560px at 100% 8%,rgba(40,100,255,.34),transparent 62%),
+ radial-gradient(900px 600px at 80% 100%,rgba(90,60,220,.30),transparent 62%),
+ linear-gradient(165deg,#061226 0%,#0a1f3f 52%,#071731 100%);
+ background-attachment:fixed;min-height:100vh}
+body:before,body:after{content:"";position:fixed;z-index:-1;pointer-events:none;border-radius:50%}
+body:before{width:380px;height:380px;left:-120px;top:32%;background:radial-gradient(circle,rgba(0,200,255,.22),transparent 70%);animation:floatA 16s ease-in-out infinite}
+body:after{width:460px;height:460px;right:-150px;top:50%;background:radial-gradient(circle,rgba(60,110,255,.26),transparent 70%);animation:floatB 19s ease-in-out infinite}
+@keyframes floatA{50%{transform:translate(40px,-50px) scale(1.08)}}
+@keyframes floatB{50%{transform:translate(-50px,40px) scale(1.1)}}
+header{background:rgba(6,18,38,.78);border-bottom:1px solid rgba(79,195,255,.28);box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.brand{color:#fff}.brand span{background:linear-gradient(90deg,#fff,#8fdcff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo{box-shadow:0 0 0 1px rgba(255,255,255,.25),0 0 22px rgba(0,190,255,.55)}
+.topline h2{color:#fff}
+#reviewCount,#examMeta,.foot{color:#9dbbe0}
+.progress{background:rgba(255,255,255,.14)}
+.progress>i{background:linear-gradient(90deg,#19d3ff,#4d8cff);box-shadow:0 0 12px rgba(25,211,255,.6)}
+.paper,.answers,.home-action{background:#fff;border:1px solid rgba(160,210,255,.35);box-shadow:0 14px 36px rgba(0,0,0,.38)}
+.home-action:before{height:6px;background:linear-gradient(90deg,#19b7ff,#3d6bff)}
+.home-action.exam:before{background:linear-gradient(90deg,#14c98a,#19b7ff)}
+.home-action:hover{border-color:#6fd0ff;box-shadow:0 22px 50px rgba(0,0,0,.5),0 0 0 1px rgba(79,195,255,.5),0 0 28px rgba(0,190,255,.3)}
+.toolbar input{border-color:rgba(79,195,255,.4)}
+.exam-btn-stack{display:flex;flex-direction:column;align-items:stretch;gap:10px;min-width:150px}
+.exam-btn-stack .btn{margin:0;width:100%}
+.back-btn,.btn.back-btn{background:linear-gradient(135deg,#ff8a3d,#ff5f6d);color:#fff;border:0;box-shadow:0 6px 16px rgba(255,100,80,.4);font-weight:700}
+.back-btn:hover:not(:disabled),.btn.back-btn:hover:not(:disabled){background:linear-gradient(135deg,#f57a28,#f04a5c);border:0;box-shadow:0 8px 22px rgba(255,100,80,.5)}
+.back-btn:focus-visible{outline:3px solid #ffc9a8;outline-offset:3px}
+.submit-btn,.btn.submit-btn{background:linear-gradient(135deg,#16c27a,#0d9f93);color:#fff;border:0;font-weight:700;box-shadow:0 6px 16px rgba(18,180,120,.4)}
+.submit-btn:hover:not(:disabled),.btn.submit-btn:hover:not(:disabled){background:linear-gradient(135deg,#10ad6a,#0a8c81);border:0;box-shadow:0 8px 22px rgba(18,180,120,.5)}
+.submit-btn:focus-visible{outline:3px solid #9ff0cc;outline-offset:3px}
+.exam-top-actions{align-items:flex-start}
+@media(prefers-reduced-motion:reduce){body:before,body:after{animation:none}}
+@media(max-width:700px){body{background-size:240px 240px,40px 40px,40px 40px,auto,auto,auto,auto}body:before,body:after{display:none}.exam-btn-stack{min-width:130px}.exam-topline{align-items:flex-start}}
+</style><style id="neon-history">
+/* ===== Ánh sáng chạy vòng quanh viền 2 ô (không rung lắc) ===== */
+.home-action{position:relative;isolation:isolate;overflow:visible;background:transparent!important;border:0!important;box-shadow:none!important;--c1:#00c8ff;--c2:#3d7bff;border-radius:22px}
+.home-action.exam{--c1:#12e6a0;--c2:#00b4ff}
+.home-action:before,.home-action.exam:before{content:none!important}
+.home-action:hover,.home-action:active{transform:none!important;filter:none}
+.neon-edge,.neon-glow{position:absolute;inset:0;border-radius:22px;overflow:hidden;pointer-events:none}
+.neon-edge{z-index:-1;background:rgba(120,200,255,.28)}
+.neon-glow{z-index:-2;inset:-4px;border-radius:26px;filter:blur(11px);opacity:.95}
+.neon-edge:before,.neon-glow:before{content:"";position:absolute;left:50%;top:50%;width:220%;aspect-ratio:1/1;transform:translate(-50%,-50%) rotate(0deg);will-change:transform;
+ background:conic-gradient(from 0deg,transparent 0deg,transparent 120deg,var(--c2) 150deg,var(--c1) 168deg,#fff 180deg,transparent 182deg,transparent 300deg,var(--c2) 330deg,var(--c1) 348deg,#fff 360deg);
+ animation:neonSpin 4.2s linear infinite}
+.neon-edge:after{content:"";position:absolute;inset:3px;border-radius:19px;background:#fff}
+@keyframes neonSpin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.home-action:hover .neon-glow{opacity:1;filter:blur(14px)}
+.home-action:hover .neon-edge:before,.home-action:hover .neon-glow:before{animation-duration:2.6s}
+/* ===== Thanh Lịch sử thi ===== */
+.home-history{max-width:900px;margin:26px auto 0}
+.history-bar{appearance:none;-webkit-appearance:none;display:flex;align-items:center;gap:16px;width:100%;min-height:78px;padding:14px 22px;text-align:left;cursor:pointer;color:#fff;border-radius:18px;border:1px solid rgba(79,195,255,.45);background:linear-gradient(135deg,rgba(15,45,92,.92),rgba(9,30,64,.92));box-shadow:0 10px 28px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.08);transition:border-color .2s,box-shadow .2s,background .2s}
+.history-bar:hover{border-color:#6fd8ff;box-shadow:0 12px 32px rgba(0,0,0,.45),0 0 22px rgba(0,190,255,.28)}
+.history-bar:focus-visible{outline:3px solid #75d4ff;outline-offset:3px}
+.hb-icon{flex:none;position:relative;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#19b7ff,#3d6bff);box-shadow:0 0 18px rgba(25,183,255,.45)}
+.hb-icon:before{content:"";position:absolute;left:11px;top:11px;width:20px;height:20px;border:2.5px solid #fff;border-radius:50%}
+.hb-icon:after{content:"";position:absolute;left:21px;top:16px;width:6px;height:9px;border-left:2.5px solid #fff;border-bottom:2.5px solid #fff;transform-origin:left bottom}
+.hb-text{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.hb-text b{font-size:17px;font-weight:700}
+.hb-text small{font-size:13.5px;line-height:1.45;color:#a9c8ec}
+.hb-go{flex:none;font-size:20px;color:#7fdcff;font-weight:700}
+/* ===== Trang lịch sử ===== */
+.hist-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
+.danger-btn,.btn.danger-btn{background:#fff;color:#c93a3a;border:1px solid #f0b4b4}
+.danger-btn:hover:not(:disabled),.btn.danger-btn:hover:not(:disabled){background:#fff2f2;border-color:#e58a8a}
+.hist-item{appearance:none;-webkit-appearance:none;display:flex;align-items:center;gap:16px;width:100%;margin:12px 0;padding:14px 18px;text-align:left;cursor:pointer;color:var(--ink);background:#fff;border:1px solid rgba(160,210,255,.35);border-radius:16px;box-shadow:0 10px 28px rgba(0,0,0,.3);transition:box-shadow .2s,border-color .2s}
+.hist-item:hover{border-color:#6fd0ff;box-shadow:0 12px 32px rgba(0,0,0,.4),0 0 0 1px rgba(79,195,255,.5)}
+.hist-item:focus-visible{outline:3px solid #75b9ff;outline-offset:3px}
+.hist-score{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;width:84px;height:68px;border-radius:14px;line-height:1.2;color:#fff}
+.hist-score b{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums}.hist-score small{font-size:12px;font-weight:600;opacity:.92}
+.hist-score.hi-good{background:linear-gradient(135deg,#16c27a,#0d9f93)}
+.hist-score.hi-mid{background:linear-gradient(135deg,#2878e8,#2fb4d4)}
+.hist-score.hi-low{background:linear-gradient(135deg,#ff8a3d,#ff5f6d)}
+.hist-info{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.hist-info b{font-size:16px;font-weight:700}.hist-info small{font-size:13.5px;color:var(--muted);line-height:1.45}
+.hist-go{flex:none;font-size:14px;font-weight:600;color:#2467b8}
+.hist-empty{text-align:center;padding:34px 20px}.hist-empty b{font-size:17px}.hist-empty p{margin:8px 0 0}
+.hist-summary .score{margin:4px 0}
+.skip-note{margin:14px 0 0;display:inline-block;padding:6px 12px;border-radius:8px;background:#fff3e6;color:#b45a12;font-size:13.5px;font-weight:600}
+@media(max-width:700px){
+ .home-history{margin-top:20px}.history-bar{padding:12px 16px;gap:12px}.hb-icon{width:40px;height:40px}.hb-icon:before{left:9px;top:9px}.hb-icon:after{left:19px;top:14px}
+ .hist-actions{flex-wrap:wrap;justify-content:flex-end}
+ .hist-item{padding:12px;gap:12px}.hist-score{width:70px;height:62px}.hist-go{display:none}
+ .neon-glow{filter:blur(8px)}
+}
+</style><style id="themes-mobile">
+:root{--t1:#fff;--t2:#9dbbe0;--hdr:rgba(6,18,38,.78);--hdrline:rgba(79,195,255,.28);--b1:#fff;--b2:#8fdcff;--blob1:rgba(0,200,255,.22);--blob2:rgba(60,110,255,.26);--track:rgba(255,255,255,.14);--tbg:rgba(255,255,255,.10);--tbd:rgba(255,255,255,.30);--tc:#fff}
+.topline h2{color:var(--t1)}
+#reviewCount,#examMeta,.foot{color:var(--t2)}
+header{background:var(--hdr);border-bottom-color:var(--hdrline)}
+.brand{color:var(--t1)}.brand span{background:linear-gradient(90deg,var(--b1),var(--b2));-webkit-background-clip:text;background-clip:text}
+.progress{background:var(--track)}
+body:before{background:radial-gradient(circle,var(--blob1),transparent 70%)}
+body:after{background:radial-gradient(circle,var(--blob2),transparent 70%)}
+/* ===== Nút + bảng chọn hình nền ===== */
+.theme-btn{appearance:none;-webkit-appearance:none;display:inline-flex;align-items:center;gap:9px;flex:none;min-height:42px;padding:0 15px;border-radius:12px;cursor:pointer;font-size:14.5px;font-weight:600;line-height:1;white-space:nowrap;color:var(--tc);background:var(--tbg);border:1px solid var(--tbd);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background .15s,border-color .15s,box-shadow .15s}
+.theme-btn:hover{border-color:#6fd8ff;box-shadow:0 0 16px rgba(0,190,255,.25)}
+.theme-btn:focus-visible{outline:3px solid #75d4ff;outline-offset:3px}
+.theme-btn svg{width:20px;height:20px;flex:none}
+.theme-panel{position:fixed;z-index:1500;top:68px;right:max(16px,calc((100% - 1120px)/2));width:392px;max-width:calc(100vw - 24px);max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);overflow-y:auto;-webkit-overflow-scrolling:touch;padding:16px;border-radius:18px;background:rgba(10,24,48,.97);border:1px solid rgba(79,195,255,.4);box-shadow:0 24px 60px rgba(0,0,0,.55);color:#fff;display:none}
+.theme-panel.open{display:block;animation:tpIn .16s ease-out}
+@keyframes tpIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.tp-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.tp-head b{font-size:16px;font-weight:700}
+.tp-close{appearance:none;-webkit-appearance:none;width:34px;height:34px;border-radius:10px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;font-size:16px;line-height:1;cursor:pointer}
+.tp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.swatch{appearance:none;-webkit-appearance:none;position:relative;display:flex;flex-direction:column;gap:7px;padding:6px;border-radius:14px;border:2px solid transparent;background:rgba(255,255,255,.06);cursor:pointer;color:#fff;text-align:left}
+.swatch:hover{background:rgba(255,255,255,.12)}
+.swatch:focus-visible{outline:3px solid #75d4ff;outline-offset:2px}
+.swatch .sw-prev{display:block;height:62px;border-radius:9px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.swatch .sw-name{font-size:13.5px;font-weight:600;line-height:1.25;padding:0 2px 2px}
+.swatch.active{border-color:#35d0ff;background:rgba(53,208,255,.14)}
+.swatch.active:after{content:"✓";position:absolute;right:12px;top:12px;width:22px;height:22px;border-radius:50%;background:#19b7ff;color:#fff;font-size:13px;font-weight:800;display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+/* ===== 10 hình nền ===== */
+html[data-bg="matrix"]{--t2:#7fd9a3;--hdr:rgba(1,12,6,.84);--hdrline:rgba(0,255,120,.32);--b1:#eafff2;--b2:#4dff9f;--blob1:rgba(0,255,120,.16);--blob2:rgba(0,200,90,.18)}
+html[data-bg="matrix"] body{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22220%22 height=%22220%22%3E%3Cg fill=%22%232dff8a%22 font-family=%22Consolas,Menlo,monospace%22 font-size=%2215%22 font-weight=%22700%22%3E%3Ctext x=%228%22 y=%2222%22 opacity=%22.30%22%3E1 0 1 1%3C/text%3E%3Ctext x=%228%22 y=%2242%22 opacity=%22.18%22%3E0 1 0%3C/text%3E%3Ctext x=%228%22 y=%2262%22 opacity=%22.10%22%3E1 1%3C/text%3E%3Ctext x=%2296%22 y=%2270%22 opacity=%22.12%22%3E0 1%3C/text%3E%3Ctext x=%2296%22 y=%2290%22 opacity=%22.26%22%3E1 0 0 1%3C/text%3E%3Ctext x=%2296%22 y=%22110%22 opacity=%22.34%22%3E0 1 1 0 1%3C/text%3E%3Ctext x=%2296%22 y=%22130%22 opacity=%22.16%22%3E1 0%3C/text%3E%3Ctext x=%22170%22 y=%2230%22 opacity=%22.26%22%3E01%3C/text%3E%3Ctext x=%22170%22 y=%2250%22 opacity=%22.14%22%3E10%3C/text%3E%3Ctext x=%2230%22 y=%22150%22 opacity=%22.14%22%3E0 0 1%3C/text%3E%3Ctext x=%2230%22 y=%22170%22 opacity=%22.30%22%3E1 0 1 0 1%3C/text%3E%3Ctext x=%2230%22 y=%22190%22 opacity=%22.2%22%3E0 1%3C/text%3E%3Ctext x=%22150%22 y=%22180%22 opacity=%22.30%22%3E1 1 0 0%3C/text%3E%3Ctext x=%22150%22 y=%22200%22 opacity=%22.16%22%3E0 1 0%3C/text%3E%3C/g%3E%3C/svg%3E") 0 0/220px 220px,radial-gradient(800px 500px at 15% 0%,rgba(0,255,120,.20),transparent 62%),radial-gradient(900px 600px at 90% 100%,rgba(0,200,90,.18),transparent 62%),linear-gradient(180deg,#010b05,#02170b 60%,#010a05);background-attachment:fixed}
+html[data-bg="galaxy"]{--t2:#c4b3f0;--hdr:rgba(10,6,34,.84);--hdrline:rgba(170,130,255,.36);--b1:#fff;--b2:#cdb8ff;--blob1:rgba(150,80,255,.22);--blob2:rgba(50,100,255,.22)}
+html[data-bg="galaxy"] body{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22260%22 height=%22260%22%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%2220%22 cy=%2230%22 r=%221.4%22 opacity=%22.7%22/%3E%3Ccircle cx=%2290%22 cy=%2214%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22170%22 cy=%2248%22 r=%221.8%22 opacity=%22.8%22/%3E%3Ccircle cx=%22236%22 cy=%2222%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%2252%22 cy=%2296%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22128%22 cy=%22110%22 r=%221.5%22 opacity=%22.7%22/%3E%3Ccircle cx=%22214%22 cy=%22120%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%2230%22 cy=%22176%22 r=%221.6%22 opacity=%22.75%22/%3E%3Ccircle cx=%22104%22 cy=%22196%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22186%22 cy=%22186%22 r=%221.3%22 opacity=%22.6%22/%3E%3Ccircle cx=%22244%22 cy=%22236%22 r=%221.6%22 opacity=%22.7%22/%3E%3Ccircle cx=%2270%22 cy=%22244%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22150%22 cy=%22250%22 r=%221.1%22 opacity=%22.5%22/%3E%3C/g%3E%3Cg stroke=%22%23cdb8ff%22 stroke-width=%221.2%22 opacity=%22.5%22%3E%3Cpath d=%22M170 100v8M166 104h8%22/%3E%3Cpath d=%22M60 40v7M56.5 43.5h7%22/%3E%3Cpath d=%22M200 220v8M196 224h8%22/%3E%3C/g%3E%3C/svg%3E") 0 0/260px 260px,radial-gradient(700px 500px at 80% 8%,rgba(150,80,255,.46),transparent 62%),radial-gradient(800px 560px at 0% 90%,rgba(40,90,255,.40),transparent 62%),radial-gradient(600px 420px at 55% 55%,rgba(220,80,200,.16),transparent 62%),linear-gradient(170deg,#07061c 0%,#140b3a 55%,#0a0828 100%);background-attachment:fixed}
+html[data-bg="carbon"]{--t2:#b4bcc8;--hdr:rgba(12,14,18,.86);--hdrline:rgba(255,90,70,.38);--b1:#fff;--b2:#ff8a6a;--blob1:rgba(255,70,60,.16);--blob2:rgba(255,150,40,.14)}
+html[data-bg="carbon"] body{background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 7px),repeating-linear-gradient(-45deg,rgba(0,0,0,.28) 0 2px,transparent 2px 7px),radial-gradient(800px 500px at 100% 0%,rgba(255,60,60,.30),transparent 62%),radial-gradient(800px 560px at 0% 100%,rgba(255,150,40,.22),transparent 62%),linear-gradient(165deg,#0d0f13 0%,#1b1f27 55%,#101318 100%);background-attachment:fixed}
+html[data-bg="aurora"]{--t2:#a6e4dc;--hdr:rgba(4,16,31,.82);--hdrline:rgba(60,255,200,.32);--b1:#fff;--b2:#8dffe0;--blob1:rgba(0,255,170,.16);--blob2:rgba(150,80,255,.2)}
+html[data-bg="aurora"] body{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22260%22 height=%22260%22%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%2220%22 cy=%2230%22 r=%221.4%22 opacity=%22.7%22/%3E%3Ccircle cx=%2290%22 cy=%2214%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22170%22 cy=%2248%22 r=%221.8%22 opacity=%22.8%22/%3E%3Ccircle cx=%22236%22 cy=%2222%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%2252%22 cy=%2296%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22128%22 cy=%22110%22 r=%221.5%22 opacity=%22.7%22/%3E%3Ccircle cx=%22214%22 cy=%22120%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%2230%22 cy=%22176%22 r=%221.6%22 opacity=%22.75%22/%3E%3Ccircle cx=%22104%22 cy=%22196%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22186%22 cy=%22186%22 r=%221.3%22 opacity=%22.6%22/%3E%3Ccircle cx=%22244%22 cy=%22236%22 r=%221.6%22 opacity=%22.7%22/%3E%3Ccircle cx=%2270%22 cy=%22244%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22150%22 cy=%22250%22 r=%221.1%22 opacity=%22.5%22/%3E%3C/g%3E%3Cg stroke=%22%23cdb8ff%22 stroke-width=%221.2%22 opacity=%22.5%22%3E%3Cpath d=%22M170 100v8M166 104h8%22/%3E%3Cpath d=%22M60 40v7M56.5 43.5h7%22/%3E%3Cpath d=%22M200 220v8M196 224h8%22/%3E%3C/g%3E%3C/svg%3E") 0 0/260px 260px,radial-gradient(700px 500px at 20% 8%,rgba(0,255,170,.38),transparent 62%),radial-gradient(800px 560px at 82% 0%,rgba(90,120,255,.44),transparent 62%),radial-gradient(800px 560px at 62% 70%,rgba(190,80,255,.30),transparent 62%),radial-gradient(900px 600px at 0% 100%,rgba(0,200,255,.28),transparent 62%),linear-gradient(170deg,#04101f 0%,#071a2e 100%);background-attachment:fixed}
+/* hai nền sáng */
+html[data-bg="paper"]{--t1:#12304d;--t2:#526b84;--hdr:rgba(255,255,255,.80);--hdrline:rgba(40,110,200,.22);--b1:#12304d;--b2:#2878e8;--blob1:rgba(40,140,255,.14);--blob2:rgba(255,170,90,.16);--track:rgba(40,100,180,.16);--tbd:rgba(40,110,200,.32)}
+html[data-bg="paper"] body{background:radial-gradient(circle,rgba(40,110,200,.20) 1.3px,transparent 1.7px) 0 0/26px 26px,radial-gradient(900px 560px at 0% 0%,rgba(120,200,255,.55),transparent 62%),radial-gradient(800px 560px at 100% 100%,rgba(170,150,255,.38),transparent 62%),linear-gradient(170deg,#f4f9ff,#e3eefb);background-attachment:fixed}
+
+/* ===== nền sáng: Trời quang / Trời xanh mây / Mây hồng ===== */
+html[data-bg="paper"],html[data-bg="sky"],html[data-bg="pastel"]{--tbg:rgba(255,255,255,.88);--tc:#12304d}
+html[data-bg="paper"] .paper,html[data-bg="paper"] .answers,html[data-bg="paper"] .hist-item,html[data-bg="paper"] .result-card,html[data-bg="sky"] .paper,html[data-bg="sky"] .answers,html[data-bg="sky"] .hist-item,html[data-bg="sky"] .result-card,html[data-bg="pastel"] .paper,html[data-bg="pastel"] .answers,html[data-bg="pastel"] .hist-item,html[data-bg="pastel"] .result-card{box-shadow:0 10px 28px rgba(30,70,130,.16)}
+html[data-bg="sky"]{--t1:#0b2a4a;--t2:#2b5a87;--hdr:rgba(255,255,255,.78);--hdrline:rgba(30,110,200,.25);--b1:#0b2a4a;--b2:#1f7ae0;--blob1:rgba(255,240,180,.35);--blob2:rgba(255,255,255,.35);--track:rgba(20,90,170,.18);--tbd:rgba(30,110,200,.35)}
+html[data-bg="sky"] body{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22440%22 height=%22280%22%3E%3Cdefs%3E%3Cfilter id=%22f%22 x=%22-20%25%22 y=%22-30%25%22 width=%22140%25%22 height=%22160%25%22%3E%3CfeGaussianBlur stdDeviation=%222.4%22/%3E%3C/filter%3E%3C/defs%3E%3Cg fill=%22%23fff%22 filter=%22url(%23f)%22%3E%3Cg opacity=%22.85%22%3E%3Cellipse cx=%2290%22 cy=%2270%22 rx=%2258%22 ry=%2220%22/%3E%3Cellipse cx=%2262%22 cy=%2262%22 rx=%2232%22 ry=%2222%22/%3E%3Cellipse cx=%22108%22 cy=%2254%22 rx=%2236%22 ry=%2226%22/%3E%3C/g%3E%3Cg opacity=%22.62%22%3E%3Cellipse cx=%22300%22 cy=%22172%22 rx=%2270%22 ry=%2222%22/%3E%3Cellipse cx=%22270%22 cy=%22160%22 rx=%2234%22 ry=%2224%22/%3E%3Cellipse cx=%22322%22 cy=%22152%22 rx=%2240%22 ry=%2228%22/%3E%3C/g%3E%3Cg opacity=%22.45%22%3E%3Cellipse cx=%22382%22 cy=%2242%22 rx=%2240%22 ry=%2212%22/%3E%3Cellipse cx=%22362%22 cy=%2236%22 rx=%2220%22 ry=%2214%22/%3E%3C/g%3E%3Cg opacity=%22.55%22%3E%3Cellipse cx=%22120%22 cy=%22232%22 rx=%2250%22 ry=%2216%22/%3E%3Cellipse cx=%22100%22 cy=%22224%22 rx=%2226%22 ry=%2218%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") 0 0/440px 280px,radial-gradient(520px 420px at 88% 6%,rgba(255,246,200,.9),transparent 65%),linear-gradient(180deg,#58b1f7 0%,#8ccbfb 38%,#c9e8ff 72%,#e8f5ff 100%);background-attachment:fixed}
+html[data-bg="pastel"]{--t1:#3a2060;--t2:#7a5f9c;--hdr:rgba(255,255,255,.78);--hdrline:rgba(160,100,220,.28);--b1:#3a2060;--b2:#a45be0;--blob1:rgba(255,150,200,.25);--blob2:rgba(160,130,255,.22);--track:rgba(140,90,200,.18);--tbd:rgba(160,100,220,.38)}
+html[data-bg="pastel"] body{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22440%22 height=%22280%22%3E%3Cdefs%3E%3Cfilter id=%22f%22 x=%22-20%25%22 y=%22-30%25%22 width=%22140%25%22 height=%22160%25%22%3E%3CfeGaussianBlur stdDeviation=%222.4%22/%3E%3C/filter%3E%3C/defs%3E%3Cg fill=%22%23fff%22 filter=%22url(%23f)%22%3E%3Cg opacity=%22.85%22%3E%3Cellipse cx=%2290%22 cy=%2270%22 rx=%2258%22 ry=%2220%22/%3E%3Cellipse cx=%2262%22 cy=%2262%22 rx=%2232%22 ry=%2222%22/%3E%3Cellipse cx=%22108%22 cy=%2254%22 rx=%2236%22 ry=%2226%22/%3E%3C/g%3E%3Cg opacity=%22.62%22%3E%3Cellipse cx=%22300%22 cy=%22172%22 rx=%2270%22 ry=%2222%22/%3E%3Cellipse cx=%22270%22 cy=%22160%22 rx=%2234%22 ry=%2224%22/%3E%3Cellipse cx=%22322%22 cy=%22152%22 rx=%2240%22 ry=%2228%22/%3E%3C/g%3E%3Cg opacity=%22.45%22%3E%3Cellipse cx=%22382%22 cy=%2242%22 rx=%2240%22 ry=%2212%22/%3E%3Cellipse cx=%22362%22 cy=%2236%22 rx=%2220%22 ry=%2214%22/%3E%3C/g%3E%3Cg opacity=%22.55%22%3E%3Cellipse cx=%22120%22 cy=%22232%22 rx=%2250%22 ry=%2216%22/%3E%3Cellipse cx=%22100%22 cy=%22224%22 rx=%2226%22 ry=%2218%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") 0 0/440px 280px,radial-gradient(700px 500px at 0% 0%,rgba(255,170,215,.62),transparent 62%),radial-gradient(800px 560px at 100% 10%,rgba(170,150,255,.55),transparent 62%),radial-gradient(900px 600px at 50% 100%,rgba(255,214,160,.6),transparent 62%),linear-gradient(170deg,#f6ebff,#ffe6f2 55%,#fff1e2);background-attachment:fixed}
+/* ===== nền tối kiểu vũ trụ: Tinh vân / Đêm sao / Sao băng ===== */
+html[data-bg="nebula"]{--t2:#d3b8f0;--hdr:rgba(14,6,40,.84);--hdrline:rgba(220,120,255,.38);--b1:#fff;--b2:#ffb3f0;--blob1:rgba(255,70,170,.2);--blob2:rgba(60,120,255,.22)}
+html[data-bg="nebula"] body{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22260%22 height=%22260%22%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%2220%22 cy=%2230%22 r=%221.4%22 opacity=%22.7%22/%3E%3Ccircle cx=%2290%22 cy=%2214%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22170%22 cy=%2248%22 r=%221.8%22 opacity=%22.8%22/%3E%3Ccircle cx=%22236%22 cy=%2222%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%2252%22 cy=%2296%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22128%22 cy=%22110%22 r=%221.5%22 opacity=%22.7%22/%3E%3Ccircle cx=%22214%22 cy=%22120%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%2230%22 cy=%22176%22 r=%221.6%22 opacity=%22.75%22/%3E%3Ccircle cx=%22104%22 cy=%22196%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22186%22 cy=%22186%22 r=%221.3%22 opacity=%22.6%22/%3E%3Ccircle cx=%22244%22 cy=%22236%22 r=%221.6%22 opacity=%22.7%22/%3E%3Ccircle cx=%2270%22 cy=%22244%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22150%22 cy=%22250%22 r=%221.1%22 opacity=%22.5%22/%3E%3C/g%3E%3Cg stroke=%22%23cdb8ff%22 stroke-width=%221.2%22 opacity=%22.5%22%3E%3Cpath d=%22M170 100v8M166 104h8%22/%3E%3Cpath d=%22M60 40v7M56.5 43.5h7%22/%3E%3Cpath d=%22M200 220v8M196 224h8%22/%3E%3C/g%3E%3C/svg%3E") 0 0/260px 260px,radial-gradient(700px 500px at 22% 18%,rgba(255,70,170,.42),transparent 62%),radial-gradient(800px 560px at 82% 12%,rgba(60,120,255,.46),transparent 62%),radial-gradient(700px 500px at 55% 72%,rgba(130,60,255,.38),transparent 62%),radial-gradient(900px 600px at 0% 100%,rgba(0,220,200,.26),transparent 62%),linear-gradient(170deg,#0a0524 0%,#150a3a 55%,#0b0626 100%);background-attachment:fixed}
+html[data-bg="starry"]{--t2:#b5c9f0;--hdr:rgba(2,10,38,.84);--hdrline:rgba(150,190,255,.36);--b1:#fff;--b2:#ffe9a8;--blob1:rgba(255,235,160,.14);--blob2:rgba(60,110,255,.2)}
+html[data-bg="starry"] body{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22340%22 height=%22340%22%3E%3Cg fill=%22%23fff3c8%22%3E%3Cpath d=%22M70 40q0 0 8 8q-8 8-8 8q0 0-8-8q8-8 8-8z%22 transform=%22translate(0 -8) scale(1.7) translate(-47 -27)%22/%3E%3Cpath id=%22s%22 d=%22M0-12Q0 0 12 0Q0 0 0 12Q0 0-12 0Q0 0 0-12Z%22 transform=%22translate(246 74)%22/%3E%3Cpath d=%22M0-9Q0 0 9 0Q0 0 0 9Q0 0-9 0Q0 0 0-9Z%22 fill=%22%23fff%22 transform=%22translate(90 250)%22/%3E%3Cpath d=%22M0-7Q0 0 7 0Q0 0 0 7Q0 0-7 0Q0 0 0-7Z%22 transform=%22translate(300 270)%22/%3E%3Cpath d=%22M0-6Q0 0 6 0Q0 0 0 6Q0 0-6 0Q0 0 0-6Z%22 fill=%22%23fff%22 transform=%22translate(180 170)%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%2224%22 cy=%22120%22 r=%221.6%22 opacity=%22.8%22/%3E%3Ccircle cx=%22130%22 cy=%2230%22 r=%221.2%22 opacity=%22.6%22/%3E%3Ccircle cx=%22210%22 cy=%22230%22 r=%221.6%22 opacity=%22.7%22/%3E%3Ccircle cx=%22318%22 cy=%22140%22 r=%221.3%22 opacity=%22.6%22/%3E%3Ccircle cx=%2246%22 cy=%22300%22 r=%221.4%22 opacity=%22.7%22/%3E%3Ccircle cx=%22260%22 cy=%22310%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22150%22 cy=%2296%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22300%22 cy=%2220%22 r=%221.5%22 opacity=%22.7%22/%3E%3C/g%3E%3C/svg%3E") 0 0/340px 340px,radial-gradient(420px 420px at 88% 7%,rgba(255,244,200,.40),transparent 68%),radial-gradient(900px 600px at 10% 100%,rgba(70,120,255,.34),transparent 62%),radial-gradient(800px 560px at 60% 45%,rgba(40,80,200,.22),transparent 62%),linear-gradient(175deg,#020b2a 0%,#0b1f55 55%,#14306e 100%);background-attachment:fixed}
+html[data-bg="meteor"]{--t2:#9bd6ec;--hdr:rgba(3,12,26,.84);--hdrline:rgba(80,210,255,.36);--b1:#fff;--b2:#8fe9ff;--blob1:rgba(0,200,255,.16);--blob2:rgba(80,100,255,.18)}
+html[data-bg="meteor"] body{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22320%22 height=%22320%22%3E%3Cdefs%3E%3ClinearGradient id=%22m%22%3E%3Cstop offset=%220%22 stop-color=%22%237fe3ff%22 stop-opacity=%220%22/%3E%3Cstop offset=%221%22 stop-color=%22%23ffffff%22 stop-opacity=%22.9%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform=%22rotate(-35 160 160)%22%3E%3Crect x=%2230%22 y=%2270%22 width=%22120%22 height=%222.2%22 rx=%221.1%22 fill=%22url(%23m)%22/%3E%3Ccircle cx=%22150%22 cy=%2271.1%22 r=%222.4%22 fill=%22%23fff%22/%3E%3Crect x=%22170%22 y=%22170%22 width=%22150%22 height=%222%22 rx=%221%22 fill=%22url(%23m)%22 opacity=%22.7%22/%3E%3Ccircle cx=%22320%22 cy=%22171%22 r=%222.2%22 fill=%22%23fff%22 opacity=%22.8%22/%3E%3Crect x=%22-20%22 y=%22230%22 width=%2290%22 height=%221.6%22 rx=%22.8%22 fill=%22url(%23m)%22 opacity=%22.55%22/%3E%3Ccircle cx=%2270%22 cy=%22230.8%22 r=%221.8%22 fill=%22%23fff%22 opacity=%22.7%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%2240%22 cy=%2240%22 r=%221.3%22 opacity=%22.7%22/%3E%3Ccircle cx=%22260%22 cy=%2260%22 r=%221.1%22 opacity=%22.5%22/%3E%3Ccircle cx=%2290%22 cy=%22290%22 r=%221.3%22 opacity=%22.6%22/%3E%3Ccircle cx=%22290%22 cy=%22250%22 r=%221.5%22 opacity=%22.7%22/%3E%3Ccircle cx=%22170%22 cy=%22130%22 r=%221%22 opacity=%22.5%22/%3E%3C/g%3E%3C/svg%3E") 0 0/320px 320px,radial-gradient(800px 520px at 100% 0%,rgba(0,200,255,.30),transparent 62%),radial-gradient(900px 600px at 0% 100%,rgba(60,90,255,.28),transparent 62%),linear-gradient(170deg,#040d1c 0%,#0a2440 60%,#06182e 100%);background-attachment:fixed}
+/* ===== Tối ưu điện thoại ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh;overflow-x:hidden}
+img,svg{max-width:100%}
+@media(max-width:700px){
+ html body,html[data-bg] body{background-attachment:scroll!important}
+ header{padding:9px 14px;padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right));min-height:58px;gap:10px}
+ .brand{font-size:17px;gap:10px;min-width:0}.logo{width:34px;height:34px;border-radius:11px}
+ .theme-btn{min-height:40px;padding:0 13px;font-size:14px;gap:7px}
+ .theme-panel{top:60px;left:12px;right:12px;width:auto;max-width:none;padding:14px}
+ .swatch .sw-prev{height:54px}
+ main{padding:0 14px;padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right));margin:12px auto 44px}
+ .home-cards{margin-top:22px;gap:20px;grid-template-columns:1fr}
+ .home-action{min-height:190px;padding:22px}
+ .neon-edge:after{inset:3px}
+ .action-topline{margin-bottom:16px}.action-title{font-size:21px;margin-bottom:8px}.action-desc{font-size:14.5px;line-height:1.6}
+ .home-action .pill{margin-top:18px}
+ .history-bar{min-height:70px}
+ .topline{margin:18px 0 14px;gap:10px}.topline h2{font-size:22px}
+ .toolbar input{flex:1 1 100%;width:100%;max-width:none;min-width:0;font-size:16px}
+ .toolbar{gap:8px}
+ .paper,.answers{padding:16px;border-radius:14px}
+ .qhead{gap:10px}.qtitle{font-size:16px;line-height:1.55}.qnum{min-width:58px;padding:5px 10px;font-size:12.5px}
+ .opts{grid-template-columns:1fr;margin:14px 0 0}
+ .opt,.examopt{padding:11px 12px;font-size:15px;min-height:50px}
+ .exam-topline{display:grid;grid-template-columns:1fr;gap:12px}
+ .exam-topline h2{margin:0}
+ .exam-top-actions{display:grid;grid-template-columns:1fr auto;gap:10px;margin:0;width:100%;align-items:stretch}
+ .timer{justify-content:center;align-self:stretch;font-size:24px;min-height:0;border-radius:14px}
+ .exam-btn-stack{min-width:140px}
+ .examnav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+ .examnav .btn{width:100%}
+ .examnav .toolbar{display:block;width:100%}
+ .result{padding:26px 16px}.score{font-size:46px}
+ .result .btn{width:100%;margin:8px 0 0}
+ .hist-actions{width:100%;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .hist-actions .btn{width:100%}
+ .topline .lobby-btn{margin-left:auto}
+ .answergrid{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}
+ .confirm-panel{padding:22px}
+ .confirm-panel .confirm-buttons{display:grid;grid-template-columns:1fr 1fr}
+ .confirm-panel .confirm-buttons .btn{min-width:0;width:100%}
+}
+@media(max-width:380px){
+ .brand span{font-size:16px}
+ .theme-btn .tb-text{display:none}.theme-btn{padding:0 11px}
+ .exam-btn-stack{min-width:124px}.timer{font-size:21px}
+ .hist-score{width:62px}.hist-info small{font-size:12.5px}
+}
+</style><style id="result-card">
+.result-card{--rc:#16c27a;--rc2:#0d9f93;--rcbg:#ecfaf3;--rcline:rgba(22,194,122,.45);position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"info ring" "actions ring";column-gap:28px;row-gap:20px;align-items:center;margin:14px 0;padding:28px 32px;border-radius:22px;background:#fff;border:1px solid rgba(160,210,255,.35);box-shadow:0 14px 36px rgba(0,0,0,.38),0 0 0 2px var(--rcline),0 0 34px color-mix(in srgb,var(--rc) 35%,transparent);overflow:hidden}
+.result-card[data-tier="low"]{--rc:#ee3b3b;--rc2:#ff6a4d;--rcbg:#fff1f1;--rcline:rgba(238,59,59,.5)}
+.result-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:linear-gradient(180deg,var(--rc),var(--rc2))}
+.rc-info{grid-area:info;min-width:0}.rc-ringwrap{grid-area:ring}.rc-actions{grid-area:actions}
+.rc-info .result-mark{color:var(--rc);font-size:12px;font-weight:700;letter-spacing:.14em}
+.rc-title{display:flex;align-items:center;gap:10px;margin:6px 0 16px;font-size:24px;font-weight:800;line-height:1.25;color:var(--rc);letter-spacing:-.01em}
+.rc-badge{flex:none;position:relative;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--rc),var(--rc2))}
+.result-card[data-tier="good"] .rc-badge:after{content:"";position:absolute;left:9px;top:5px;width:6px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.result-card[data-tier="low"] .rc-badge:before{content:"";position:absolute;left:12.5px;top:6px;width:3px;height:10px;border-radius:2px;background:#fff}
+.result-card[data-tier="low"] .rc-badge:after{content:"";position:absolute;left:12.5px;top:19px;width:3px;height:3px;border-radius:50%;background:#fff}
+.result-card[data-tier="low"] .rc-badge{animation:rcPulse 1.6s ease-in-out infinite}
+@keyframes rcPulse{50%{box-shadow:0 0 0 7px rgba(238,59,59,.18)}}
+.rc-stats{display:flex;flex-wrap:wrap;gap:12px}
+.rc-stat{display:flex;align-items:center;gap:12px;min-width:130px;padding:10px 16px 10px 10px;border-radius:14px;border:1px solid #e4ecf5;background:#f8fbff}
+.rc-stat small{display:block;font-size:13px;font-weight:600;color:var(--muted);line-height:1.2}
+.rc-stat b{display:block;font-size:26px;font-weight:800;line-height:1.15;font-variant-numeric:tabular-nums}
+.rc-dot{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;font-size:18px;font-weight:800;color:#fff}
+.rc-stat.ok{background:#ecfaf3;border-color:#c9efdc}.rc-stat.ok b{color:#0f8f5c}.rc-stat.ok .rc-dot{background:linear-gradient(135deg,#16c27a,#0d9f93)}
+.rc-stat.bad{background:#fff1f1;border-color:#f6cccc}.rc-stat.bad b{color:#d42f2f}.rc-stat.bad .rc-dot{background:linear-gradient(135deg,#ee3b3b,#ff6a4d)}
+.rc-stat.skip{background:#f3f6fa;border-color:#e0e7f0}.rc-stat.skip b{color:#5d7186}.rc-stat.skip .rc-dot{background:#8fa2b6}
+.rc-line{display:flex;justify-content:space-between;align-items:baseline;margin:18px 0 8px;font-size:15px;font-weight:700;color:var(--ink)}
+.rc-pct{font-size:14px;font-weight:700;color:var(--rc);font-variant-numeric:tabular-nums}
+.rc-bar{height:10px;border-radius:99px;background:#e8eef6;overflow:hidden}
+.rc-bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--rc),var(--rc2));transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.rc-ringwrap{display:flex;flex-direction:column;align-items:center;gap:12px}
+.rc-ring{--p:0;position:relative;width:176px;height:176px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--rc) calc(var(--p)*1%),#e8eef6 0);box-shadow:0 0 0 6px var(--rcbg),0 10px 30px color-mix(in srgb,var(--rc) 32%,transparent)}
+.rc-ring-in{display:flex;flex-direction:column;align-items:center;justify-content:center;width:136px;height:136px;border-radius:50%;background:#fff;box-shadow:inset 0 2px 8px rgba(22,48,74,.08)}
+.rc-ring-in b{font-size:56px;font-weight:800;line-height:1;color:var(--rc);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.rc-ring-in span{margin-top:4px;font-size:16px;font-weight:700;color:var(--muted)}
+.rc-sub{font-size:13px;font-weight:600;color:var(--muted)}
+.rc-actions{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:700px){
+ .result-card{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"info ring" "actions actions";column-gap:14px;row-gap:18px;padding:20px 16px 18px 22px;border-radius:18px}
+ .rc-title{font-size:19px;margin:4px 0 12px;gap:8px}.rc-badge{width:24px;height:24px}
+ .result-card[data-tier="good"] .rc-badge:after{left:7.5px;top:4px;width:5px;height:10px}
+ .result-card[data-tier="low"] .rc-badge:before{left:10.5px;top:5px;height:9px}.result-card[data-tier="low"] .rc-badge:after{left:10.5px;top:17px}
+ .rc-stats{flex-direction:column;gap:8px}
+ .rc-stat{min-width:0;padding:7px 12px 7px 8px;gap:10px}.rc-stat b{font-size:21px}.rc-stat small{font-size:12px}.rc-dot{width:30px;height:30px;font-size:15px}
+ .rc-line{margin:14px 0 7px;font-size:14px}
+ .rc-ringwrap{align-self:start;gap:8px;padding-top:6px}
+ .rc-ring{width:112px;height:112px;box-shadow:0 0 0 4px var(--rcbg),0 8px 22px color-mix(in srgb,var(--rc) 30%,transparent)}
+ .rc-ring-in{width:86px;height:86px}.rc-ring-in b{font-size:36px}.rc-ring-in span{font-size:13px;margin-top:2px}
+ .rc-sub{font-size:11.5px}
+ .rc-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.rc-actions .btn{width:100%}
+}
+@media(max-width:360px){.rc-ring{width:98px;height:98px}.rc-ring-in{width:74px;height:74px}.rc-ring-in b{font-size:31px}.rc-actions .btn{padding:0 10px;font-size:14px}}
+</style><style>
+.qtitle{min-width:0;flex:1}
+.qcode{margin:12px 0 0;padding:14px 16px;background:#0f172a;color:#e8eef7;border:1px solid #334155;border-radius:12px;font:500 14px/1.7 ui-monospace,Consolas,Menlo,monospace;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:4}
+.qcode code{font:inherit;color:inherit;background:none;padding:0}
+@media(max-width:600px){.qhead:has(.qcode){flex-direction:column;align-items:flex-start}.qhead:has(.qcode) .qtitle{width:100%}.qcode{font-size:13px;padding:12px}}
+</style><style>
+@media(max-width:700px){
+.topline.exam-topline{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:12px 10px;align-items:center}
+.exam-topline .exam-top-actions,.exam-topline .exam-btn-stack{display:contents}
+.exam-topline h2{grid-area:1/1;margin:0}
+.exam-topline .back-btn{grid-area:1/2;justify-self:end;width:auto;min-height:40px;margin:0;padding:0 14px}
+.exam-topline .timer{grid-area:2/1;align-self:center;justify-content:center;width:100%;min-height:56px;padding:0 14px;font-size:28px;font-weight:800;letter-spacing:1px;border-radius:14px}
+.exam-topline .submit-btn{grid-area:2/2;width:100%;min-height:48px;margin:0;font-size:16px;border-radius:14px;align-self:center}
+}
+</style>
+<style>
+#savedToast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom,0px));transform:translate(-50%,16px);z-index:9999;padding:13px 22px;border-radius:999px;background:#0f9f6e;color:#fff;font-weight:700;white-space:nowrap;box-shadow:0 10px 28px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+#savedToast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<style>
+.jump{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.jump-round{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:linear-gradient(135deg,#2878e8,#36bfd0);color:#fff;font:800 19px/1 inherit;font-family:inherit;cursor:pointer;box-shadow:0 5px 14px rgba(40,120,232,.35)}
+.jump-box{display:none;align-items:center;gap:8px}
+.jump.open .jump-box{display:flex}
+.jump input{width:96px;height:44px;box-sizing:border-box;border-radius:999px;border:1px solid #cfe0f2;background:#fff;color:#16324f;text-align:center;font:700 16px inherit;font-family:inherit}
+#jumpMsg{font-weight:700}
+#reviewList .paper{scroll-margin-top:90px}
+#reviewList .paper.jumped{outline:3px solid #2878e8;outline-offset:2px}
+</style>
+<style>#jumpBtn{font-size:15px}</style>
+<style>
+.jump-box{display:flex}
+.jump input{width:112px}
+.jump-round.go{width:68px;border-radius:999px;display:flex;align-items:center;justify-content:center;padding:0}
+.jump-round.go svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<style>
+.jump input:placeholder-shown~.jump-round.go{display:none}
+#jumpMsg{color:var(--t2)}
+html[data-bg="s-red"]{--t1:#4a0d1c;--t2:#4a0d1c;--hdr:rgba(255,255,255,.8);--hdrline:rgba(120,90,150,.25);--b1:#4a0d1c;--b2:#c92a45;--tbg:rgba(255,255,255,.88);--tc:#4a0d1c;--tbd:rgba(120,90,150,.35);--track:rgba(90,60,120,.18);--blob1:rgba(255,255,255,.3);--blob2:rgba(255,255,255,.3)}
+html[data-bg="s-red"] body{background:radial-gradient(520px 420px at 85% 8%,rgba(255,170,110,.55),transparent 65%),radial-gradient(700px 500px at 0% 45%,rgba(255,90,120,.55),transparent 65%),linear-gradient(175deg,#ee5a6f,#ff8c82 45%,#ffc3a8 75%,#ffe6d6);background-attachment:fixed}
+html[data-bg="s-gold"]{--t1:#4a2c00;--t2:#4a2c00;--hdr:rgba(255,255,255,.8);--hdrline:rgba(120,90,150,.25);--b1:#4a2c00;--b2:#c47a00;--tbg:rgba(255,255,255,.88);--tc:#4a2c00;--tbd:rgba(120,90,150,.35);--track:rgba(90,60,120,.18);--blob1:rgba(255,255,255,.3);--blob2:rgba(255,255,255,.3)}
+html[data-bg="s-gold"] body{background:radial-gradient(560px 460px at 80% 6%,rgba(255,205,60,.55),transparent 65%),radial-gradient(700px 500px at 0% 60%,rgba(255,160,60,.45),transparent 65%),linear-gradient(175deg,#ffb826,#ffd45c 45%,#ffeaa0 75%,#fff7d8);background-attachment:fixed}
+html[data-bg="s-purple"]{--t1:#2a1257;--t2:#2a1257;--hdr:rgba(255,255,255,.8);--hdrline:rgba(120,90,150,.25);--b1:#2a1257;--b2:#7a3fd0;--tbg:rgba(255,255,255,.88);--tc:#2a1257;--tbd:rgba(120,90,150,.35);--track:rgba(90,60,120,.18);--blob1:rgba(255,255,255,.3);--blob2:rgba(255,255,255,.3)}
+html[data-bg="s-purple"] body{background:radial-gradient(700px 500px at 15% 5%,rgba(225,130,235,.55),transparent 65%),radial-gradient(700px 500px at 100% 40%,rgba(120,130,255,.55),transparent 65%),linear-gradient(175deg,#9a78e6,#bda2f2 45%,#e0cffc 75%,#f6efff);background-attachment:fixed}
+html[data-bg="s-pink"]{--t1:#571233;--t2:#571233;--hdr:rgba(255,255,255,.8);--hdrline:rgba(120,90,150,.25);--b1:#571233;--b2:#d6337c;--tbg:rgba(255,255,255,.88);--tc:#571233;--tbd:rgba(120,90,150,.35);--track:rgba(90,60,120,.18);--blob1:rgba(255,255,255,.3);--blob2:rgba(255,255,255,.3)}
+html[data-bg="s-pink"] body{background:radial-gradient(520px 420px at 85% 10%,rgba(255,150,130,.45),transparent 65%),radial-gradient(700px 500px at 0% 55%,rgba(210,150,255,.55),transparent 65%),linear-gradient(175deg,#ff85b8,#ffacd0 45%,#ffd3e6 75%,#fff0f6);background-attachment:fixed}
+html[data-bg="s-mint"]{--t1:#063b3f;--t2:#063b3f;--hdr:rgba(255,255,255,.8);--hdrline:rgba(120,90,150,.25);--b1:#063b3f;--b2:#0b8a86;--tbg:rgba(255,255,255,.88);--tc:#063b3f;--tbd:rgba(120,90,150,.35);--track:rgba(90,60,120,.18);--blob1:rgba(255,255,255,.3);--blob2:rgba(255,255,255,.3)}
+html[data-bg="s-mint"] body{background:radial-gradient(700px 500px at 15% 6%,rgba(130,225,160,.55),transparent 65%),radial-gradient(700px 500px at 100% 55%,rgba(90,170,255,.5),transparent 65%),linear-gradient(175deg,#45c8c4,#83ded3 45%,#c4f2e4 75%,#eefcf6);background-attachment:fixed}
+html[data-bg="n-red"]{--t2:#e4d8ff;--hdr:rgba(16,8,36,.82);--hdrline:rgba(210,160,255,.35);--b1:#fff;--b2:#ffd0f0;--blob1:rgba(255,255,255,.08);--blob2:rgba(255,255,255,.08)}
+html[data-bg="n-red"] body{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22260%22 height=%22260%22%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%2220%22 cy=%2230%22 r=%221.4%22 opacity=%22.7%22/%3E%3Ccircle cx=%2290%22 cy=%2214%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22170%22 cy=%2248%22 r=%221.8%22 opacity=%22.8%22/%3E%3Ccircle cx=%22236%22 cy=%2222%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%2252%22 cy=%2296%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22128%22 cy=%22110%22 r=%221.5%22 opacity=%22.7%22/%3E%3Ccircle cx=%22214%22 cy=%22120%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%2230%22 cy=%22176%22 r=%221.6%22 opacity=%22.75%22/%3E%3Ccircle cx=%22104%22 cy=%22196%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22186%22 cy=%22186%22 r=%221.3%22 opacity=%22.6%22/%3E%3Ccircle cx=%22244%22 cy=%22236%22 r=%221.6%22 opacity=%22.7%22/%3E%3Ccircle cx=%2270%22 cy=%22244%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22150%22 cy=%22250%22 r=%221.1%22 opacity=%22.5%22/%3E%3C/g%3E%3Cg stroke=%22%23cdb8ff%22 stroke-width=%221.2%22 opacity=%22.5%22%3E%3Cpath d=%22M170 100v8M166 104h8%22/%3E%3Cpath d=%22M60 40v7M56.5 43.5h7%22/%3E%3Cpath d=%22M200 220v8M196 224h8%22/%3E%3C/g%3E%3C/svg%3E") 0 0/260px 260px,linear-gradient(118deg,transparent 28%,rgba(255,130,120,.22) 50%,transparent 72%),radial-gradient(700px 500px at 80% 8%,rgba(230,40,80,.5),transparent 65%),radial-gradient(820px 560px at 5% 92%,rgba(255,110,60,.34),transparent 65%),linear-gradient(175deg,#14030c,#3a0a1e 55%,#1c0510);background-attachment:fixed}
+html[data-bg="n-gold"]{--t2:#e4d8ff;--hdr:rgba(16,8,36,.82);--hdrline:rgba(210,160,255,.35);--b1:#fff;--b2:#ffd0f0;--blob1:rgba(255,255,255,.08);--blob2:rgba(255,255,255,.08)}
+html[data-bg="n-gold"] body{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22340%22 height=%22340%22%3E%3Cg fill=%22%23fff3c8%22%3E%3Cpath d=%22M70 40q0 0 8 8q-8 8-8 8q0 0-8-8q8-8 8-8z%22 transform=%22translate(0 -8) scale(1.7) translate(-47 -27)%22/%3E%3Cpath id=%22s%22 d=%22M0-12Q0 0 12 0Q0 0 0 12Q0 0-12 0Q0 0 0-12Z%22 transform=%22translate(246 74)%22/%3E%3Cpath d=%22M0-9Q0 0 9 0Q0 0 0 9Q0 0-9 0Q0 0 0-9Z%22 fill=%22%23fff%22 transform=%22translate(90 250)%22/%3E%3Cpath d=%22M0-7Q0 0 7 0Q0 0 0 7Q0 0-7 0Q0 0 0-7Z%22 transform=%22translate(300 270)%22/%3E%3Cpath d=%22M0-6Q0 0 6 0Q0 0 0 6Q0 0-6 0Q0 0 0-6Z%22 fill=%22%23fff%22 transform=%22translate(180 170)%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%2224%22 cy=%22120%22 r=%221.6%22 opacity=%22.8%22/%3E%3Ccircle cx=%22130%22 cy=%2230%22 r=%221.2%22 opacity=%22.6%22/%3E%3Ccircle cx=%22210%22 cy=%22230%22 r=%221.6%22 opacity=%22.7%22/%3E%3Ccircle cx=%22318%22 cy=%22140%22 r=%221.3%22 opacity=%22.6%22/%3E%3Ccircle cx=%2246%22 cy=%22300%22 r=%221.4%22 opacity=%22.7%22/%3E%3Ccircle cx=%22260%22 cy=%22310%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22150%22 cy=%2296%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22300%22 cy=%2220%22 r=%221.5%22 opacity=%22.7%22/%3E%3C/g%3E%3C/svg%3E") 0 0/260px 260px,radial-gradient(700px 500px at 82% 16%,rgba(255,190,70,.38),transparent 65%),radial-gradient(900px 500px at 10% 100%,rgba(255,150,60,.32),transparent 65%),linear-gradient(175deg,#0b0a26,#1d1745 55%,#3a2436);background-attachment:fixed}
+html[data-bg="n-purple"]{--t2:#e4d8ff;--hdr:rgba(16,8,36,.82);--hdrline:rgba(210,160,255,.35);--b1:#fff;--b2:#ffd0f0;--blob1:rgba(255,255,255,.08);--blob2:rgba(255,255,255,.08)}
+html[data-bg="n-purple"] body{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22260%22 height=%22260%22%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%2220%22 cy=%2230%22 r=%221.4%22 opacity=%22.7%22/%3E%3Ccircle cx=%2290%22 cy=%2214%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22170%22 cy=%2248%22 r=%221.8%22 opacity=%22.8%22/%3E%3Ccircle cx=%22236%22 cy=%2222%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%2252%22 cy=%2296%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22128%22 cy=%22110%22 r=%221.5%22 opacity=%22.7%22/%3E%3Ccircle cx=%22214%22 cy=%22120%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%2230%22 cy=%22176%22 r=%221.6%22 opacity=%22.75%22/%3E%3Ccircle cx=%22104%22 cy=%22196%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22186%22 cy=%22186%22 r=%221.3%22 opacity=%22.6%22/%3E%3Ccircle cx=%22244%22 cy=%22236%22 r=%221.6%22 opacity=%22.7%22/%3E%3Ccircle cx=%2270%22 cy=%22244%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22150%22 cy=%22250%22 r=%221.1%22 opacity=%22.5%22/%3E%3C/g%3E%3Cg stroke=%22%23cdb8ff%22 stroke-width=%221.2%22 opacity=%22.5%22%3E%3Cpath d=%22M170 100v8M166 104h8%22/%3E%3Cpath d=%22M60 40v7M56.5 43.5h7%22/%3E%3Cpath d=%22M200 220v8M196 224h8%22/%3E%3C/g%3E%3C/svg%3E") 0 0/260px 260px,radial-gradient(700px 500px at 18% 22%,rgba(190,60,255,.52),transparent 65%),radial-gradient(700px 500px at 90% 48%,rgba(90,70,255,.48),transparent 65%),radial-gradient(820px 560px at 30% 95%,rgba(255,90,220,.34),transparent 65%),linear-gradient(175deg,#0d0422,#220a4c 55%,#10052a);background-attachment:fixed}
+html[data-bg="n-pink"]{--t2:#e4d8ff;--hdr:rgba(16,8,36,.82);--hdrline:rgba(210,160,255,.35);--b1:#fff;--b2:#ffd0f0;--blob1:rgba(255,255,255,.08);--blob2:rgba(255,255,255,.08)}
+html[data-bg="n-pink"] body{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22260%22 height=%22260%22%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%2220%22 cy=%2230%22 r=%221.4%22 opacity=%22.7%22/%3E%3Ccircle cx=%2290%22 cy=%2214%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22170%22 cy=%2248%22 r=%221.8%22 opacity=%22.8%22/%3E%3Ccircle cx=%22236%22 cy=%2222%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%2252%22 cy=%2296%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22128%22 cy=%22110%22 r=%221.5%22 opacity=%22.7%22/%3E%3Ccircle cx=%22214%22 cy=%22120%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%2230%22 cy=%22176%22 r=%221.6%22 opacity=%22.75%22/%3E%3Ccircle cx=%22104%22 cy=%22196%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22186%22 cy=%22186%22 r=%221.3%22 opacity=%22.6%22/%3E%3Ccircle cx=%22244%22 cy=%22236%22 r=%221.6%22 opacity=%22.7%22/%3E%3Ccircle cx=%2270%22 cy=%22244%22 r=%221%22 opacity=%22.5%22/%3E%3Ccircle cx=%22150%22 cy=%22250%22 r=%221.1%22 opacity=%22.5%22/%3E%3C/g%3E%3Cg stroke=%22%23cdb8ff%22 stroke-width=%221.2%22 opacity=%22.5%22%3E%3Cpath d=%22M170 100v8M166 104h8%22/%3E%3Cpath d=%22M60 40v7M56.5 43.5h7%22/%3E%3Cpath d=%22M200 220v8M196 224h8%22/%3E%3C/g%3E%3C/svg%3E") 0 0/260px 260px,linear-gradient(118deg,transparent 28%,rgba(255,170,220,.26) 50%,transparent 72%),radial-gradient(700px 500px at 85% 6%,rgba(255,70,160,.48),transparent 65%),radial-gradient(820px 560px at 0% 85%,rgba(170,80,255,.42),transparent 65%),linear-gradient(175deg,#19061f,#45103f 55%,#200826);background-attachment:fixed}
+html[data-bg="n-meteor"]{--t2:#e4d8ff;--hdr:rgba(16,8,36,.82);--hdrline:rgba(210,160,255,.35);--b1:#fff;--b2:#ffd0f0;--blob1:rgba(255,255,255,.08);--blob2:rgba(255,255,255,.08)}
+html[data-bg="n-meteor"] body{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22320%22 height=%22320%22%3E%3Cdefs%3E%3ClinearGradient id=%22m%22%3E%3Cstop offset=%220%22 stop-color=%22%237fe3ff%22 stop-opacity=%220%22/%3E%3Cstop offset=%221%22 stop-color=%22%23ffffff%22 stop-opacity=%22.9%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform=%22rotate(-35 160 160)%22%3E%3Crect x=%2230%22 y=%2270%22 width=%22120%22 height=%222.2%22 rx=%221.1%22 fill=%22url(%23m)%22/%3E%3Ccircle cx=%22150%22 cy=%2271.1%22 r=%222.4%22 fill=%22%23fff%22/%3E%3Crect x=%22170%22 y=%22170%22 width=%22150%22 height=%222%22 rx=%221%22 fill=%22url(%23m)%22 opacity=%22.7%22/%3E%3Ccircle cx=%22320%22 cy=%22171%22 r=%222.2%22 fill=%22%23fff%22 opacity=%22.8%22/%3E%3Crect x=%22-20%22 y=%22230%22 width=%2290%22 height=%221.6%22 rx=%22.8%22 fill=%22url(%23m)%22 opacity=%22.55%22/%3E%3Ccircle cx=%2270%22 cy=%22230.8%22 r=%221.8%22 fill=%22%23fff%22 opacity=%22.7%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%2240%22 cy=%2240%22 r=%221.3%22 opacity=%22.7%22/%3E%3Ccircle cx=%22260%22 cy=%2260%22 r=%221.1%22 opacity=%22.5%22/%3E%3Ccircle cx=%2290%22 cy=%22290%22 r=%221.3%22 opacity=%22.6%22/%3E%3Ccircle cx=%22290%22 cy=%22250%22 r=%221.5%22 opacity=%22.7%22/%3E%3Ccircle cx=%22170%22 cy=%22130%22 r=%221%22 opacity=%22.5%22/%3E%3C/g%3E%3C/svg%3E") 0 0/260px 260px,radial-gradient(700px 500px at 75% 5%,rgba(255,110,200,.45),transparent 65%),radial-gradient(820px 560px at 10% 70%,rgba(100,100,255,.45),transparent 65%),linear-gradient(175deg,#0e0828,#261256 55%,#451a52);background-attachment:fixed}
+</style>
+<style>#bai1 pre{margin:0 0 24px;padding:18px;border-radius:16px;background:#14212f;color:#e6edf3;border:1px solid #ffffff22;overflow-x:auto;font:14px/1.65 Consolas,Menlo,monospace;tab-size:4}.c-k{color:#6cb6ff}.c-s{color:#f2b880}.c-p{color:#d2a8ff}.c-n{color:#8ddb8c}</style>
+<style id="sanh-mau">
+#sanh .neon-edge:after{background:linear-gradient(135deg,#1d4ed8,#7c3aed)!important}
+#sanh .action.exam .neon-edge:after{background:linear-gradient(135deg,#c2185b,#c2410c)!important}
+#sanh .action-title,#sanh .action-desc{color:#fff!important;-webkit-text-fill-color:#fff}
+#sanh .pill{background:#fff!important;color:#1b1f4b!important;-webkit-text-fill-color:#1b1f4b}
+#sanh .mi{display:block;flex:none;width:52px;height:52px;padding:11px;margin-bottom:14px;border-radius:16px;background:#ffffff26;border:1px solid #ffffff66;color:#fff}
+</style>
+<style id="phong-to">
+@media (hover:hover){
+html body main .home-action,html body main .board-open,html body main .history-bar{transition:transform .22s ease!important}
+html body main .home-action:hover,html body main .board-open:hover,html body main .history-bar:hover{transform:scale(1.04)!important;position:relative;z-index:2}
+}
+@media (prefers-reduced-motion:reduce){html body main .home-action,html body main .board-open,html body main .history-bar{transition:none!important}}
+</style>
+</head><body>
+<header><div class="brand"><div class="logo" aria-hidden="true">S</div><span>StudyHub</span></div><button type="button" class="theme-btn" id="themeBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="themePanel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8 9"/></svg><span class="tb-text">Đổi hình nền</span></button></header>
+<div class="theme-panel" id="themePanel" role="dialog" aria-label="Chọn hình nền"><div class="tp-head"><b>Chọn hình nền</b><button type="button" class="tp-close" id="themeClose" aria-label="Đóng">✕</button></div><div class="tp-grid" id="themeGrid"></div></div>
+<main>
+<section id="sanh" class="section active"><div class="topline"><h2>Chọn môn học</h2></div><div class="cards home-cards"><button type="button" class="action  home-action" onclick="show('home')"><span class="neon-glow" aria-hidden="true"></span><span class="neon-edge" aria-hidden="true"></span><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9l2 2-2 2M12 13h4"/></svg><span class="action-title">Nhập môn công nghệ thông tin</span><span class="action-desc">Ôn tập, thi thử và xem bảng xếp hạng.</span><span class="pill">Vào học <span aria-hidden="true">→</span></span></button><button type="button" class="action exam home-action" onclick="show('lt')"><span class="neon-glow" aria-hidden="true"></span><span class="neon-edge" aria-hidden="true"></span><svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><span class="action-title">Nhập môn lập trình</span><span class="action-desc">Ôn thi các bài lập trình C++.</span><span class="pill">Vào học <span aria-hidden="true">→</span></span></button></div><div class="foot">StudyHub</div></section>
+<section id="lt" class="section"><div class="topline"><h2>Nhập môn lập trình</h2><button type="button" class="btn lobby-btn back-btn" onclick="show('sanh')">← Quay lại</button></div><div class="cards home-cards"><button type="button" class="action  home-action" onclick="show('on')"><span class="neon-glow" aria-hidden="true"></span><span class="neon-edge" aria-hidden="true"></span><span class="action-topline"></span><span class="action-title">Ôn thi</span><span class="action-desc">Xem các bài ôn và code mẫu.</span><span class="pill">Mở bài ôn <span aria-hidden="true">→</span></span></button></div></section>
+<section id="on" class="section"><div class="topline"><h2>Ôn thi</h2><button type="button" class="btn lobby-btn back-btn" onclick="show('lt')">← Quay lại</button></div><div class="cards home-cards"><button type="button" class="action  home-action" onclick="show('bai1')"><span class="neon-glow" aria-hidden="true"></span><span class="neon-edge" aria-hidden="true"></span><span class="action-topline"></span><span class="action-title">Nhập mảng, xuất mảng</span><span class="action-desc">Code C++ mẫu.</span><span class="pill">Xem code <span aria-hidden="true">→</span></span></button></div></section>
+<section id="bai1" class="section"><div class="topline"><h2>Nhập mảng, xuất mảng</h2><button type="button" class="btn lobby-btn back-btn" onclick="show('on')">← Quay lại</button></div><pre><code><span class="c-p">#include &lt;iostream&gt;</span>
+<span class="c-p">#include &lt;conio.h&gt;</span>
+<span class="c-k">using</span> <span class="c-k">namespace</span> std;
+<span class="c-k">const</span> <span class="c-k">int</span> N = <span class="c-n">100</span>;
+
+<span class="c-k">void</span> NhapMang(<span class="c-k">int</span> a[N][N], <span class="c-k">int</span> &amp;n)
+{
+    cout&lt;&lt;<span class="c-s">"Nhap vao n phan tu mang: "</span>; cin&gt;&gt;n;
+    <span class="c-k">for</span>(<span class="c-k">int</span> i=<span class="c-n">0</span>; i&lt;<span class="c-n">2</span>*n-<span class="c-n">1</span>;i++)
+        <span class="c-k">for</span>(<span class="c-k">int</span> j=<span class="c-n">0</span>; j&lt;n;j++)
+        {
+            cout&lt;&lt;<span class="c-s">"a["</span>&lt;&lt;i&lt;&lt;<span class="c-s">"]["</span>&lt;&lt;j&lt;&lt;<span class="c-s">"]="</span>; cin&gt;&gt;a[i][j];
+        }
+}
+
+<span class="c-k">void</span> XuatMang(<span class="c-k">int</span> a[N][N], <span class="c-k">int</span> n)
+{
+    cout&lt;&lt;<span class="c-s">"Mang vua nhap la:\n"</span>;
+    <span class="c-k">for</span>(<span class="c-k">int</span> i=<span class="c-n">0</span>;i&lt;<span class="c-n">2</span>*n-<span class="c-n">1</span>;i++)
+    {
+        <span class="c-k">for</span>(<span class="c-k">int</span> j=<span class="c-n">0</span>;j&lt;n;j++)
+            cout&lt;&lt;a[i][j]&lt;&lt;<span class="c-s">"\t"</span>;
+        cout&lt;&lt;<span class="c-s">"\n"</span>;
+    }
+}
+
+<span class="c-k">int</span> main()
+{
+    <span class="c-k">int</span> a[N][N], m;
+    NhapMang(a,m);
+    XuatMang(a,m);
+    <span class="c-k">return</span> <span class="c-n">0</span>;
+}</code></pre></section>
+<section id="home" class="section"><div class="topline"><h2>Nhập môn công nghệ thông tin</h2><button type="button" class="btn lobby-btn back-btn" onclick="show('sanh')">← Quay lại</button></div>
+<div class="cards home-cards">
+<button type="button" class="action home-action" onclick="show('review')">
+<span class="neon-glow" aria-hidden="true"></span><span class="neon-edge" aria-hidden="true"></span><span class="action-topline"></span><span class="action-title">Xem đề ôn tập</span>
+<span class="action-desc">Xem toàn bộ câu hỏi, các phương án và đáp án chính thức để ôn luyện.</span>
+<span class="pill">Mở kho câu hỏi <span aria-hidden="true">→</span></span></button>
+<button type="button" class="action exam home-action" onclick="openStartConfirm()">
+<span class="neon-glow" aria-hidden="true"></span><span class="neon-edge" aria-hidden="true"></span><span class="action-topline"></span><span class="action-title">Thi thử</span>
+<span class="action-desc">Làm bài kiểm tra ngẫu nhiên gồm 20 câu hỏi, thời gian tùy chọn (mặc định 30 phút).</span>
+<span class="pill">Vào thi thử <span aria-hidden="true">→</span></span></button>
+</div><button type="button" class="board-open" onclick="show('board')"><i aria-hidden="true">🏆</i><span><b>Bảng xếp hạng</b><small>Xem tổng điểm và số bài đã thi</small></span></button><div class="home-history"><button type="button" class="history-bar" onclick="show('history')"><span class="hb-icon" aria-hidden="true"></span><span class="hb-text"><b>Lịch sử thi</b><small id="historySummary">Chưa có bài thi nào.</small></span><span class="hb-go" aria-hidden="true">→</span></button></div><div class="foot">StudyHub • Nhập môn Công nghệ thông tin</div></section>
+<section id="review" class="section"><div class="topline"><h2>Đề ôn tập</h2><button class="btn lobby-btn back-btn" onclick="show('home')">← Quay lại</button></div><div class="toolbar"><input id="search" autocomplete="off" placeholder="Tìm nội dung câu hỏi..." oninput="renderReview()"><span class="muted" id="reviewCount"></span></div><div class="jump" id="jump"><button type="button" class="jump-round" id="jumpBtn" aria-label="Nhập số câu" onclick="document.getElementById('jumpInput').focus()">Số</button><span class="jump-box"><input id="jumpInput" type="text" inputmode="numeric" enterkeyhint="go" autocomplete="off" maxlength="3" placeholder="Số câu" oninput="this.value=this.value.replace(/\D/g,'');document.getElementById('jumpMsg').textContent=''" aria-label="Số câu" onkeydown="if(event.key==='Enter')goToQuestion()"><button type="button" class="jump-round go" aria-label="Đi tới câu" onclick="goToQuestion()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button></span><span class="muted" id="jumpMsg" role="status"></span></div><div id="reviewList"></div><div class="answers"><h3>Bảng đáp án tổng hợp</h3><div class="muted">Đáp án chính thức theo Phần IV của tài liệu.</div><div class="answergrid" id="answerGrid"></div></div></section>
+<section id="exam" class="section"><div class="topline exam-topline"><h2>Phòng thi thử</h2><div class="exam-top-actions"><div class="timer" id="timer">30:00</div><div class="exam-btn-stack"><button class="btn lobby-btn back-btn" onclick="confirmLeaveExam()">← Quay lại</button><button class="btn submit-btn" onclick="confirmSubmitExam()">Nộp bài</button></div></div></div><div class="muted" id="examMeta"></div><div class="progress"><i id="bar"></i></div><div class="paper" id="examQuestion"></div><div class="examnav"><button class="btn" id="prev" onclick="move(-1)">← Câu trước</button><div class="toolbar"><button class="btn primary" id="next" onclick="move(1)">Câu tiếp →</button></div></div></section>
+<section id="result" class="section"><div class="result-card" id="resultCard" data-tier="good">
+<div class="rc-info"><div class="result-heading"><div class="result-mark">KẾT QUẢ THI THỬ</div><button type="button" class="btn back-btn result-back-top" onclick="show('home')">← Quay lại</button></div><div class="rc-title" id="rcTitle"><i class="rc-badge" aria-hidden="true"></i><span id="rcTitleText">Đạt yêu cầu</span></div>
+<div class="rc-stats-layout"><div class="rc-stats"><div class="rc-stat ok"><span class="rc-dot" aria-hidden="true">✓</span><div><small>Câu đúng</small><b id="rcCorrect">0</b></div></div><div class="rc-stat bad"><span class="rc-dot" aria-hidden="true">✕</span><div><small>Câu sai</small><b id="rcWrong">0</b></div></div><div class="rc-stat skip" id="rcSkipBox"><span class="rc-dot" aria-hidden="true">–</span><div><small>Bỏ trống</small><b id="rcBlank">0</b></div></div></div><div class="rc-ringwrap"><div class="rc-ring" id="rcRing" style="--p:0" role="img" aria-label="Điểm số"><div class="rc-ring-in"><b id="rcScore">0</b><span>điểm</span></div></div><div class="rc-sub">Thang điểm 10</div></div></div>
+<div class="rc-line"><span id="rcLine">Đúng 0/20 câu</span><span class="rc-pct" id="rcPct">0%</span></div><div class="rc-bar"><i id="rcBar"></i></div></div>
+<div class="rc-actions"><button class="btn primary" onclick="openStartConfirm()">Thi đề mới</button></div>
+</div><div id="resultReview"></div></section>
+<section id="history" class="section"><div class="topline"><h2>Lịch sử thi</h2><div class="hist-actions"><button class="btn danger-btn" id="clearHistory" onclick="confirmClearHistory()">Xóa lịch sử</button><button class="btn lobby-btn back-btn" onclick="show('home')">← Quay lại</button></div></div><div id="historyList"></div></section>
+<section id="historyDetail" class="section"><div class="topline"><h2>Chi tiết bài thi</h2><button class="btn lobby-btn back-btn" onclick="show('history')">← Quay lại</button></div><div id="historyDetailBody"></div></section>
+<section id="board" class="section"><div class="topline"><h2>Bảng xếp hạng</h2><button class="btn lobby-btn back-btn" onclick="show('home')">← Quay lại</button></div><div id="boardList"></div></section>
+</main>
+
+<div class="confirm-layer" id="actionConfirm" role="dialog" aria-modal="true" aria-labelledby="actionConfirmTitle">
+<div class="confirm-panel"><div class="eyebrow" id="actionConfirmEyebrow">XÁC NHẬN</div>
+<h3 id="actionConfirmTitle">Bạn muốn thi thử?</h3>
+<p id="actionConfirmText">Bài thi gồm 20 câu hỏi ngẫu nhiên trong 30 phút.</p>
+<div class="confirm-buttons"><button type="button" class="btn" onclick="closeActionConfirm()">Để sau</button>
+<button type="button" class="btn primary" id="actionConfirmYes">Đồng ý</button></div></div></div>
+<div class="drag-scrollbar" id="quickScroll" aria-label="Thanh cuộn nhanh, kéo để di chuyển trong đề ôn tập">
+<div class="drag-scrollbar-thumb" id="quickScrollThumb" role="slider" aria-label="Vị trí cuộn" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" tabindex="0"></div>
+</div>
+
+<script>
+const QUESTIONS=[{"id": 1, "q": "Đơn vị nhỏ nhất dùng để biểu diễn thông tin trong máy tính là gì?", "options": {"A": "Byte", "B": "Bit", "C": "Kilobyte (KB)", "D": "Hertz (Hz)"}, "answer": "B"}, {"id": 2, "q": "1 Gigabyte (GB) theo chuẩn nhị phân (IEC/hệ điều hành) tương đương với bao nhiêu Megabyte (MB)?", "options": {"A": "1000 MB", "B": "1024 MB", "C": "512 MB", "D": "2048 MB"}, "answer": "B"}, {"id": 3, "q": "Đâu là trình tự đúng của chu trình xử lý thông tin cơ bản trong máy tính?", "options": {"A": "Xử lý (Process) → Nhập (Input) → Xuất (Output) → Lưu trữ (Storage)", "B": "Nhập (Input) → Xử lý (Process) → Xuất (Output) → Lưu trữ (Storage)", "C": "Nhập (Input) → Lưu trữ (Storage) → Xuất (Output) → Xử lý (Process)", "D": "Xuất (Output) → Nhập (Input) → Xử lý (Process) → Lưu trữ (Storage)"}, "answer": "B"}, {"id": 4, "q": "Thế hệ máy tính thứ tư (từ khoảng năm 1971 đến nay) sử dụng công nghệ linh kiện điện tử chủ yếu nào?", "options": {"A": "Đèn điện tử chân không", "B": "Bóng bán dẫn (Transistor)", "C": "Mạch tích hợp cỡ nhỏ (IC)", "D": "Bộ vi xử lý (Microprocessor - VLSI)"}, "answer": "D"}, {"id": 5, "q": "Trong lĩnh vực CNTT, thuật ngữ 'ICT' là viết tắt của cụm từ tiếng Anh nào?", "options": {"A": "Internet and Computer Technology", "B": "Information and Communication Technology", "C": "International Computer Training", "D": "Information Control Technique"}, "answer": "B"}, {"id": 6, "q": "Sự khác biệt cơ bản nhất giữa 'Dữ liệu' (Data) và 'Thông tin' (Information) là gì?", "options": {"A": "Dữ liệu đã được xử lý, còn thông tin là các con số thô.", "B": "Dữ liệu là các sự kiện/con số thô chưa qua xử lý, còn thông tin là dữ liệu đã được xử lý và mang lại ý nghĩa.", "C": "Dữ liệu chỉ tồn tại dưới dạng văn bản, thông tin tồn tại dưới dạng hình ảnh.", "D": "Hai khái niệm này hoàn toàn giống nhau."}, "answer": "B"}, {"id": 7, "q": "Lĩnh vực nào sau đây tập trung vào việc phát triển các hệ thống máy tính có khả năng thực hiện những nhiệm vụ đòi hỏi trí thông minh của con người?", "options": {"A": "Điện toán đám mây (Cloud Computing)", "B": "Trí tuệ nhân tạo (AI)", "C": "Chuỗi khối (Blockchain)", "D": "Internet vạn vật (IoT)"}, "answer": "B"}, {"id": 8, "q": "Kiến trúc máy tính Von Neumann bao gồm các thành phần cơ bản nào?", "options": {"A": "CPU, Bộ nhớ chính, Thiết bị vào/ra và Hệ thống Bus kết nối", "B": "Màn hình, Bàn phím, Chuột và Máy in", "C": "Hệ điều hành, Phần mềm ứng dụng và Trình điều khiển", "D": "Ổ cứng HDD, Ổ cứng SSD và USB"}, "answer": "A"}, {"id": 9, "q": "Số thập phân 25 khi chuyển sang hệ nhị phân (cơ số 2) có giá trị là bao nhiêu?", "options": {"A": "11001", "B": "10011", "C": "11101", "D": "10101"}, "answer": "A"}, {"id": 10, "q": "Số nhị phân 101101 khi chuyển sang hệ thập phân (cơ số 10) bằng bao nhiêu?", "options": {"A": "43", "B": "45", "C": "47", "D": "53"}, "answer": "B"}, {"id": 11, "q": "Trong hệ thập lục phân (Hexadecimal - cơ số 16), ký tự 'F' biểu diễn giá trị nào trong hệ thập phân?", "options": {"A": "10", "B": "14", "C": "15", "D": "16"}, "answer": "C"}, {"id": 12, "q": "Số thập lục phân 2A (cơ số 16) tương ứng với giá trị nào trong hệ thập phân?", "options": {"A": "32", "B": "42", "C": "210", "D": "40"}, "answer": "B"}, {"id": 13, "q": "Bảng mã ASCII chuẩn sử dụng bao nhiêu bit để mã hóa mỗi ký tự?", "options": {"A": "7 bit (mã hóa được 128 ký tự)", "B": "8 bit (mã hóa được 256 ký tự)", "C": "16 bit", "D": "32 bit"}, "answer": "A"}, {"id": 14, "q": "Tại sao bảng mã Unicode (như UTF-8) lại được sử dụng phổ biến trên toàn cầu hiện nay?", "options": {"A": "Vì nó chỉ tốn 1 bit cho mỗi ký tự.", "B": "Vì nó hỗ trợ biểu diễn hầu hết các ngôn ngữ trên thế giới (bao gồm tiếng Việt có dấu) và ký hiệu đặc biệt.", "C": "Vì nó chỉ chạy được trên hệ điều hành Windows.", "D": "Vì nó tự động dịch ngôn ngữ sang tiếng Anh."}, "answer": "B"}, {"id": 15, "q": "Phép cộng hai số nhị phân 1011 + 0110 cho kết quả là bao nhiêu?", "options": {"A": "10001", "B": "1111", "C": "10101", "D": "10011"}, "answer": "A"}, {"id": 16, "q": "Cổng logic nào cho kết quả đầu ra bằng 1 CHỈ KHI tất cả các đầu vào đều bằng 1?", "options": {"A": "Cổng OR", "B": "Cổng AND", "C": "Cổng XOR", "D": "Cổng NOT"}, "answer": "B"}, {"id": 17, "q": "Thành phần nào được ví như 'bộ não' của máy tính, chịu trách nhiệm thực thi các lệnh của chương trình?", "options": {"A": "RAM", "B": "Hard Disk Drive (HDD)", "C": "CPU (Central Processing Unit)", "D": "Motherboard"}, "answer": "C"}, {"id": 18, "q": "Hai thành phần chính bên trong một bộ vi xử lý (CPU) là gì?", "options": {"A": "RAM và ROM", "B": "Khối điều khiển (CU) và Khối tính toán số học - logic (ALU)", "C": "Ổ cứng và Card đồ họa", "D": "Bàn phím và Chuột"}, "answer": "B"}, {"id": 19, "q": "Đặc điểm nào sau đây đúng với bộ nhớ RAM (Random Access Memory)?", "options": {"A": "Dữ liệu vẫn được giữ nguyên khi tắt nguồn máy tính.", "B": "Là bộ nhớ khả biến (volatile), dữ liệu sẽ bị mất khi ngắt nguồn điện.", "C": "Chỉ cho phép đọc dữ liệu, không thể ghi đè.", "D": "Có tốc độ truy xuất chậm hơn ổ cứng HDD."}, "answer": "B"}, {"id": 20, "q": "Bộ nhớ ROM (Read-Only Memory) trên bo mạch chủ thường dùng để lưu trữ gì?", "options": {"A": "Các tệp tin phim ảnh của người dùng", "B": "Chương trình khởi động cơ bản (BIOS/UEFI) của máy tính", "C": "Bộ nhớ đệm của trình duyệt web", "D": "Hệ điều hành Windows hoàn chỉnh"}, "answer": "B"}, {"id": 21, "q": "Thứ tự sắp xếp các loại bộ nhớ theo tốc độ truy xuất GIẢM DẦN (từ nhanh nhất đến chậm nhất) là:", "options": {"A": "Thanh ghi (Register) → Bộ nhớ đệm (Cache) → RAM → Ổ cứng (SSD/HDD)", "B": "RAM → Cache → Thanh ghi → Ổ cứng", "C": "Cache → Thanh ghi → Ổ cứng → RAM", "D": "Ổ cứng → RAM → Cache → Thanh ghi"}, "answer": "A"}, {"id": 22, "q": "Nhóm thiết bị nào sau đây CHỈ bao gồm các thiết bị nhập (Input Devices)?", "options": {"A": "Bàn phím, Chuột, Máy quét (Scanner), Microphone", "B": "Màn hình, Máy in, Loa, Máy chiếu", "C": "Màn hình cảm ứng, Bàn phím, Máy in", "D": "Chuột, Loa, Webcam, Tai nghe"}, "answer": "A"}, {"id": 23, "q": "So với ổ cứng truyền thống HDD, ổ cứng thể rắn SSD có ưu điểm nổi bật nào?", "options": {"A": "Sử dụng đĩa từ quay cơ học nên chịu va đập tốt hơn.", "B": "Tốc độ đọc/ghi dữ liệu nhanh hơn nhiều, không có bộ phận chuyển động cơ học và hoạt động êm ái.", "C": "Giá thành trên mỗi GB luôn rẻ hơn HDD.", "D": "Không cần nguồn điện để lưu trữ dữ liệu trong lúc ghi."}, "answer": "B"}, {"id": 24, "q": "Đơn vị nào thường dùng để đo tốc độ xung nhịp (Clock Speed) của CPU?", "options": {"A": "Megabyte (MB)", "B": "Gigahertz (GHz)", "C": "Mbps", "D": "DPI"}, "answer": "B"}, {"id": 25, "q": "Phần mềm máy tính được chia thành hai nhóm chính nào?", "options": {"A": "Phần mềm miễn phí và Phần mềm trả phí", "B": "Phần mềm hệ thống (System Software) và Phần mềm ứng dụng (Application Software)", "C": "Phần mềm văn phòng và Phần mềm đồ họa", "D": "Phần mềm trực tuyến và Phần mềm ngoại tuyến"}, "answer": "B"}, {"id": 26, "q": "Chức năng chính của Hệ điều hành (Operating System) là gì?", "options": {"A": "Soạn thảo văn bản và tính toán bảng tính", "B": "Quản lý tài nguyên phần cứng, điều phối tiến trình và cung cấp giao diện giao tiếp giữa người dùng với máy tính", "C": "Thiết kế đồ họa 3D và chỉnh sửa video", "D": "Chỉ dùng để kết nối mạng Internet"}, "answer": "B"}, {"id": 27, "q": "Đâu là ví dụ về hệ điều hành mã nguồn mở (Open Source)?", "options": {"A": "Microsoft Windows 11", "B": "macOS", "C": "Ubuntu Linux", "D": "iOS"}, "answer": "C"}, {"id": 28, "q": "Trình điều khiển thiết bị (Device Driver) có vai trò gì?", "options": {"A": "Diệt virus cho ổ cứng", "B": "Giúp hệ điều hành hiểu và giao tiếp, điều khiển được một thiết bị phần cứng cụ thể (như card màn hình, máy in)", "C": "Tăng dung lượng vật lý của thanh RAM", "D": "Nén dữ liệu trước khi gửi qua email"}, "answer": "B"}, {"id": 29, "q": "Trong hệ điều hành Windows, tổ hợp phím nào dùng để mở nhanh cửa sổ Task Manager?", "options": {"A": "Ctrl + C", "B": "Ctrl + Shift + Esc", "C": "Alt + F4", "D": "Windows + D"}, "answer": "B"}, {"id": 30, "q": "Trong cấu trúc tên tệp (ví dụ: bao_cao.docx), phần mở rộng (.docx) cho hệ điều hành biết điều gì?", "options": {"A": "Kích thước của tệp tin", "B": "Định dạng tệp và phần mềm ứng dụng mặc định dùng để mở tệp đó", "C": "Ngày giờ tạo tệp tin", "D": "Vị trí ổ đĩa lưu tệp"}, "answer": "B"}, {"id": 31, "q": "Phần mềm nào sau đây thuộc nhóm phần mềm nguồn mở miễn phí dùng thay thế cho bộ Microsoft Office?", "options": {"A": "Adobe Photoshop", "B": "LibreOffice", "C": "CorelDRAW", "D": "AutoCAD"}, "answer": "B"}, {"id": 32, "q": "Mạng cục bộ kết nối các máy tính trong phạm vi hẹp như một văn phòng, tòa nhà hoặc trường học được gọi là gì?", "options": {"A": "WAN (Wide Area Network)", "B": "LAN (Local Area Network)", "C": "MAN (Metropolitan Area Network)", "D": "PAN (Personal Area Network)"}, "answer": "B"}, {"id": 33, "q": "Thiết bị mạng nào có chức năng định tuyến (tìm đường đi tối ưu) cho các gói tin giữa các mạng khác nhau?", "options": {"A": "Hub", "B": "Repeater", "C": "Router (Bộ định tuyến)", "D": "Switch (Bộ chuyển mạch)"}, "answer": "C"}, {"id": 34, "q": "Địa chỉ IPv4 có độ dài bao nhiêu bit và thường được viết dưới dạng nào?", "options": {"A": "32 bit, chia thành 4 nhóm số thập phân cách nhau bởi dấu chấm (ví dụ: 192.168.1.1)", "B": "64 bit, chia thành 4 nhóm hệ thập lục phân", "C": "128 bit, chia thành 8 nhóm cách nhau bởi dấu hai chấm", "D": "16 bit, gồm 2 nhóm số nhị phân"}, "answer": "A"}, {"id": 35, "q": "Hệ thống phân giải tên miền (DNS) có chức năng gì trên Internet?", "options": {"A": "Cấp phát địa chỉ MAC cho card mạng", "B": "Chuyển đổi tên miền dễ nhớ (như google.com) thành địa chỉ IP tương ứng và ngược lại", "C": "Mã hóa dữ liệu thanh toán ngân hàng", "D": "Chặn các cuộc tấn công từ chối dịch vụ"}, "answer": "B"}, {"id": 36, "q": "Giao thức HTTPS an toàn hơn HTTP ở điểm nào?", "options": {"A": "Tốc độ tải trang nhanh gấp 10 lần HTTP.", "B": "Sử dụng chứng chỉ SSL/TLS để mã hóa dữ liệu truyền tải giữa trình duyệt và máy chủ.", "C": "Không cần sử dụng địa chỉ IP để kết nối.", "D": "Chỉ hoạt động trên mạng nội bộ không cần Internet."}, "answer": "B"}, {"id": 37, "q": "Trong mô hình tham chiếu OSI, có tất cả bao nhiêu tầng (Layer)?", "options": {"A": "4 tầng", "B": "5 tầng", "C": "7 tầng", "D": "8 tầng"}, "answer": "C"}, {"id": 38, "q": "Địa chỉ vật lý gắn cố định vào card giao tiếp mạng (NIC) của mỗi thiết bị được gọi là gì?", "options": {"A": "Địa chỉ IP", "B": "Địa chỉ MAC", "C": "Địa chỉ URL", "D": "Địa chỉ DNS"}, "answer": "B"}, {"id": 39, "q": "Dịch vụ lưu trữ trực tuyến như Google Drive, OneDrive, Dropbox thuộc mô hình công nghệ nào?", "options": {"A": "Điện toán đám mây (Cloud Computing)", "B": "Điện toán lượng tử", "C": "Thực tế ảo (VR)", "D": "Mạng ngang hàng P2P thuần túy"}, "answer": "A"}, {"id": 40, "q": "Thuật toán (Algorithm) là gì?", "options": {"A": "Một loại ngôn ngữ lập trình bậc cao", "B": "Một dãy hữu hạn các bước/chỉ thị rõ ràng để giải quyết một bài toán cụ thể", "C": "Một linh kiện điện tử bên trong CPU", "D": "Một phần mềm diệt virus"}, "answer": "B"}, {"id": 41, "q": "Tính chất nào sau đây KHÔNG phải là tính chất bắt buộc của một thuật toán?", "options": {"A": "Tính dừng (hữu hạn)", "B": "Tính xác định (rõ ràng)", "C": "Tính đúng đắn", "D": "Phải được viết bằng ngôn ngữ lập trình C++"}, "answer": "D"}, {"id": 42, "q": "Trong lưu đồ thuật toán (Flowchart), hình thoi (Diamond) thường được dùng để biểu diễn thao tác nào?", "options": {"A": "Bắt đầu hoặc kết thúc thuật toán", "B": "Nhập hoặc xuất dữ liệu", "C": "Kiểm tra điều kiện / Rẽ nhánh quyết định (Đúng/Sai)", "D": "Thực hiện phép gán hoặc tính toán"}, "answer": "C"}, {"id": 43, "q": "Sự khác biệt chính giữa Trình biên dịch (Compiler) và Trình thông dịch (Interpreter) là gì?", "options": {"A": "Compiler dịch toàn bộ mã nguồn sang mã máy trước khi chạy; Interpreter dịch và thực thi từng dòng lệnh một.", "B": "Compiler chỉ dùng cho Python; Interpreter chỉ dùng cho C++.", "C": "Interpreter tạo ra tệp thực thi (.exe) độc lập, còn Compiler thì không.", "D": "Không có sự khác biệt nào giữa hai khái niệm này."}, "answer": "A"}, {"id": 44, "q": "Ba cấu trúc điều khiển cơ bản trong lập trình cấu trúc là gì?", "options": {"A": "Tuần tự, Rẽ nhánh (lựa chọn) và Lặp", "B": "Nhập, Xuất và Xóa", "C": "Mảng, Chuỗi và Con trỏ", "D": "Biến, Hằng và Hàm"}, "answer": "A"}, {"id": 45, "q": "Trong cơ sở dữ liệu quan hệ (RDBMS), ngôn ngữ chuẩn dùng để truy vấn và thao tác dữ liệu là gì?", "options": {"A": "HTML", "B": "SQL (Structured Query Language)", "C": "CSS", "D": "XML"}, "answer": "B"}, {"id": 46, "q": "Khóa chính (Primary Key) trong một bảng cơ sở dữ liệu có đặc điểm gì?", "options": {"A": "Có thể chứa giá trị rỗng (NULL) và trùng lặp.", "B": "Xác định duy nhất mỗi bản ghi (hàng) trong bảng và không được phép chứa giá trị NULL.", "C": "Mỗi bảng phải có ít nhất 3 khóa chính.", "D": "Chỉ dùng để lưu trữ mật khẩu người dùng."}, "answer": "B"}, {"id": 47, "q": "Ba trụ cột cốt lõi của An toàn thông tin (mô hình CIA Triad) là gì?", "options": {"A": "Bí mật (Confidentiality), Toàn vẹn (Integrity) và Sẵn sàng (Availability)", "B": "Tốc độ (Speed), Chi phí (Cost) và Hiệu năng (Performance)", "C": "Mật khẩu (Password), Tường lửa (Firewall) và Sao lưu (Backup)", "D": "Phần cứng (Hardware), Phần mềm (Software) và Mạng (Network)"}, "answer": "A"}, {"id": 48, "q": "Hình thức tấn công mạng nào sử dụng email, tin nhắn hoặc trang web giả mạo các tổ chức uy tín để lừa người dùng cung cấp mật khẩu, thông tin thẻ ngân hàng?", "options": {"A": "DDoS", "B": "Phishing (Tấn công giả mạo)", "C": "Brute Force", "D": "SQL Injection"}, "answer": "B"}, {"id": 49, "q": "Loại mã độc nào mã hóa toàn bộ dữ liệu trên máy tính nạn nhân và đòi tiền chuộc để mở khóa?", "options": {"A": "Spyware", "B": "Adware", "C": "Ransomware", "D": "Worm"}, "answer": "C"}, {"id": 50, "q": "Xác thực hai yếu tố (2FA - Two-Factor Authentication) giúp tăng cường bảo mật bằng cách nào?", "options": {"A": "Yêu cầu người dùng nhập mật khẩu hai lần giống nhau.", "B": "Kết hợp mật khẩu với một yếu tố xác minh thứ hai (như mã OTP, ứng dụng Authenticator, sinh trắc học).", "C": "Tự động đổi mật khẩu mỗi 5 phút.", "D": "Tắt hoàn toàn kết nối Internet khi đăng nhập."}, "answer": "B"}, {"id": 51, "q": "Tường lửa (Firewall) trong hệ thống mạng có tác dụng chính là gì?", "options": {"A": "Tăng tốc độ tải xuống của trình duyệt web", "B": "Giám sát và kiểm soát lưu lượng mạng ra/vào dựa trên các quy tắc bảo mật được thiết lập", "C": "Sửa chữa các lỗi phần cứng của ổ đĩa", "D": "Tạo bản sao lưu tự động lên đám mây"}, "answer": "B"}, {"id": 52, "q": "Hành vi sao chép, phân phối hoặc sử dụng phần mềm thương mại có bản quyền mà không có giấy phép hợp pháp vi phạm điều gì?", "options": {"A": "Vi phạm bản quyền phần mềm (Luật Sở hữu trí tuệ).", "B": "Quy chuẩn giao thức mạng TCP/IP", "C": "Tiêu chuẩn thiết kế phần cứng", "D": "Quy định về kích thước tệp tin"}, "answer": "A"}, {"id": 53, "q": "Công nghệ thông tin là gì?", "options": {"A": "Bao gồm nhiều lĩnh vực khác nhau như phần cứng, phần mềm, mạng và an toàn thông tin, truyền thông đa phương tiện.", "B": "Là lập trình và trí tuệ nhân tạo.", "C": "Là trí tuệ nhân tạo, phần mềm, phần cứng.", "D": "Là việc sử dụng máy tính và điện thoại phục vụ cho hoạt động hằng ngày của con người."}, "answer": "A"}, {"id": 54, "q": "Tốc độ của máy tính được đo bằng gì?", "options": {"A": "Byte (B).", "B": "Giga byte (GB).", "C": "Hertz (Hz).", "D": "Giga hertz (GHz)."}, "answer": "D"}, {"id": 55, "q": "Ngôn ngữ máy là:", "options": {"A": "ngôn ngữ lưu đồ dùng để vẽ lưu đồ giải thuật.", "B": "ngôn ngữ giả giống với ngôn ngữ tự nhiên.", "C": "các chỉ thị dưới dạng nhị phân, can thiệp trực tiếp vào các mạch điện tử.", "D": "ngôn ngữ tự nhiên như ngôn ngữ tiếng Việt."}, "answer": "C"}, {"id": 56, "q": "Nhiệm vụ chính của lập trình viên là gì?", "options": {"A": "Dùng thử và tìm lỗi của phần mềm.", "B": "Thiết kế, thẩm định kiến trúc phần mềm.", "C": "Thiết kế, xây dựng và bảo trì phần mềm.", "D": "Lập kế hoạch cho dự án phần mềm."}, "answer": "C"}, {"id": 57, "q": "Trong Task Manager (tab Startup), mục Startup có ý nghĩa gì?", "options": {"A": "Danh sách các ứng dụng mà người dùng đã chạy từ khi khởi động máy tính.", "B": "Cho hoặc không cho ứng dụng tự động chạy khi máy tính được khởi động.", "C": "Danh sách các hệ điều hành được chạy tự động mỗi khi máy tính khởi động.", "D": "Danh sách các phần mềm ẩn đang có trên máy tính dưới chế độ nền."}, "answer": "B"}, {"id": 58, "q": "ASCII là viết tắt của:", "options": {"A": "American Standard Code for Information Internet.", "B": "American Standard Code for Information Interchange.", "C": "American Standard Code for International Interchange.", "D": "American Standard Code for Internet Interchange."}, "answer": "B"}, {"id": 59, "q": "Nhiệm vụ chính của kiến trúc sư phần mềm là gì?", "options": {"A": "Thiết kế, thẩm định kiến trúc phần mềm.", "B": "Dùng thử và tìm lỗi của phần mềm.", "C": "Thiết kế, xây dựng và bảo trì phần mềm.", "D": "Lập kế hoạch cho dự án phần mềm."}, "answer": "A"}, {"id": 60, "q": "Máy tính thế hệ thứ ba (1964 đến 1970):", "options": {"A": "sử dụng công nghệ transistor.", "B": "sử dụng công nghệ mạch tích hợp.", "C": "sử dụng công nghệ ống chân không.", "D": "sử dụng công nghệ bộ vi xử lý."}, "answer": "B"}, {"id": 61, "q": "Căn cứ vào công nghệ chế tạo, người ta chia máy tính ra làm mấy thế hệ?", "options": {"A": "3", "B": "4", "C": "5", "D": "2"}, "answer": "B"}, {"id": 62, "q": "Nền tảng của chuyển đổi số là gì?", "options": {"A": "Mạng 5G, IoT, Cloud computing, AI, Big data.", "B": "Mạng 4G, IoT, Cloud computing, AI, Big data, Toán, công nghệ sinh học.", "C": "Mạng 4G, IoT, Cloud computing, AI, Big data, Toán, công nghệ sinh học, CNTT.", "D": "Mạng 4G, IoT, Cloud computing, AI, Big data, Đa phương tiện, thương mại điện tử."}, "answer": "A"}, {"id": 63, "q": "Kết quả đổi số 2024 trong hệ thập phân sang hệ nhị phân là:", "options": {"A": "10000010100", "B": "001010000001", "C": "000101111111", "D": "11111101000"}, "answer": "D"}, {"id": 64, "q": "Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh: for item in [1,3,5,8]: print(item, end=\" \")", "options": {"A": "1 3 5 8", "B": "1, 3, 5, 8", "C": "3 5 8", "D": "1 3 5"}, "answer": "A"}, {"id": 65, "q": "Máy tính không thể biểu diễn số thực bằng dãy số nhị phân.", "options": {"A": "Đúng.", "B": "Sai."}, "answer": "B"}, {"id": 66, "q": "Kiểu dữ liệu number trong Python có kích cỡ như thế nào?", "options": {"A": "Không giới hạn, phụ thuộc vào bộ nhớ của máy tính.", "B": "2 Bytes.", "C": "4 Bytes.", "D": "8 Bytes."}, "answer": "A"}, {"id": 67, "q": "Sơ đồ thuật toán (bắt đầu gán KQ bằng số nhỏ hơn giữa a và b, giảm dần KQ cho đến khi KQ chia hết cho cả a và b) là thuật toán gì?", "options": {"A": "Tìm ước số chung lớn nhất của 2 số a và b", "B": "Tìm bội số chung lớn nhất của 2 số a và b", "C": "Tìm bội số chung nhỏ nhất của 2 số a và b", "D": "Tìm ước số chung nhỏ nhất của 2 số a và b"}, "answer": "A"}, {"id": 68, "q": "Để liên kết các câu lệnh thành khối lệnh trong Python, người ta dùng cách nào?", "options": {"A": "Cặp dấu ngoặc nhọn {}.", "B": "Cặp dấu ngoặc đơn ().", "C": "Dấu chấm phẩy.", "D": "Căn lề trái các câu lệnh."}, "answer": "D"}, {"id": 69, "q": "Địa chỉ 127.0.0.1 là địa chỉ:", "options": {"A": "Google server (máy chủ Google).", "B": "Facebook server (máy chủ Facebook).", "C": "local host (máy tính cá nhân không kết nối Internet).", "D": "Internet server (máy chủ Internet)."}, "answer": "C"}, {"id": 70, "q": "Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh: for i in range(2020, 2025): if (i%4==0) and (i%100!=0): print(i, end=\" \")", "options": {"A": "2020.", "B": "2020 2024.", "C": "2024.", "D": "2021 2022 2023 2024."}, "answer": "B"}, {"id": 71, "q": "Kết quả đổi số âm -2024 trong hệ thập phân sang hệ nhị phân 16 bit là:", "options": {"A": "1111 1000 0001 1000", "B": "1111 1000 0001 0111", "C": "1111 1101 0000 0000", "D": "0000 0111 1110 1000"}, "answer": "A"}, {"id": 72, "q": "Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh tính lũy thừa xy: gọi magic(3, 4) và in print(\"Kết quả gọi hàm magic(x,y)=\", magic(x,y)) .", "options": {"A": "Kết quả gọi hàm magic(x,y)= 81.", "B": "Kết quả gọi hàm magic(x,y)= 12.", "C": "Kết quả gọi hàm magic(x,y)= 16.", "D": "Kết quả gọi hàm magic(x,y)= 64."}, "answer": "A"}, {"id": 73, "q": "Máy tính Windows 11 – 64 bit: Số nguyên dương được biểu diễn bằng số nhị phân bao nhiêu bit?", "options": {"A": "16.", "B": "128.", "C": "32.", "D": "64."}, "answer": "D"}, {"id": 74, "q": "Khi mua máy tính, dung lượng bộ nhớ được tính bằng gì?", "options": {"A": "Byte (B).", "B": "Giga byte (GB).", "C": "Hertz (Hz).", "D": "Giga hertz (GHz)."}, "answer": "B"}, {"id": 75, "q": "Có thể dùng các phần mềm sau đây để duyệt web:", "options": {"A": "Google Chrome, Microsoft Edge, Cốc Cốc.", "B": "Microsoft Edge, Windows Explorer.", "C": "Windows Explorer, Google Chrome, Microsoft Edge, Cốc Cốc.", "D": "Windows Explorer, Cốc Cốc, Google Chrome."}, "answer": "A"}, {"id": 76, "q": "Nhiệm vụ chính của kiểm thử là gì?", "options": {"A": "Dùng thử và tìm lỗi của phần mềm.", "B": "Thiết kế, thẩm định kiến trúc phần mềm.", "C": "Thiết kế, xây dựng và bảo trì phần mềm.", "D": "Lập kế hoạch cho dự án phần mềm."}, "answer": "A"}, {"id": 77, "q": "Trong thông số System Information hiển thị \"Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz, 2592 Mhz...\", tốc độ của máy tính là:", "options": {"A": "571GT.", "B": "9750H.", "C": "2.60GHz.", "D": "2592MHz."}, "answer": "C"}, {"id": 78, "q": "CPU là viết tắt của?", "options": {"A": "Control Processing Unit.", "B": "Central Processing Unit.", "C": "Computing Processing Unit.", "D": "Computing Programming Unit."}, "answer": "B"}, {"id": 79, "q": "Chủ thể tham gia vào chuyển đổi số quốc gia gồm?", "options": {"A": "Cơ quan nhà nước, doanh nghiệp tư nhân.", "B": "Cơ quan nhà nước, mọi công dân.", "C": "Cơ quan nhà nước, doanh nghiệp tư nhân, mọi công dân.", "D": "Cơ quan nhà nước, doanh nghiệp tư nhân, mọi công dân đủ 18 tuổi."}, "answer": "C"}, {"id": 80, "q": "Máy tính thế hệ thứ tư (1970 đến nay):", "options": {"A": "sử dụng công nghệ transistor.", "B": "sử dụng công nghệ mạch tích hợp.", "C": "sử dụng công nghệ ống chân không.", "D": "sử dụng công nghệ bộ vi xử lý."}, "answer": "D"}, {"id": 81, "q": "Nội dung của chuyển đổi số quốc gia VN là gì?", "options": {"A": "Trang bị hạ tầng, đào tạo nhân lực, xây dựng chính xác.", "B": "Phát triển thương mại điện tử.", "C": "Xây dựng chính phủ số, kinh tế số và xã hội số.", "D": "Phát triển hạ tầng CNTT và TT."}, "answer": "C"}, {"id": 82, "q": "Chuyển đổi số là gì?", "options": {"A": "Là quá trình và chiến lược sử dụng CNTT và truyền thông để thay đổi cách thức tổ chức, hoạt động, văn hóa, cách phục vụ của doanh nghiệp.", "B": "Là trang bị máy tính, Internet phục vụ cho quản lý.", "C": "Là sử dụng CNTT phục vụ cho quản lý.", "D": "Mạng 4G, IoT, Cloud computing, AI, Big data, Đa phương tiện, thương mại điện tử."}, "answer": "A"}, {"id": 83, "q": "Cho biết kết quả khi thực hiện đoạn lệnh: name=\"Gook lucks\"; note='you!'; print(name + \" to \" + note)", "options": {"A": "to you!", "B": "Gook lucks", "C": "Gook lucks to you!", "D": "Đoạn code bị lỗi."}, "answer": "C"}, {"id": 84, "q": "Số nguyên âm được biểu diễn bằng số nhị phân thì bít bên trái nhất bằng 1.", "options": {"A": "Đúng.", "B": "Sai."}, "answer": "A"}, {"id": 85, "q": "Kết quả đổi số âm -2024 trong hệ thập phân sang hệ nhị phân 16 bit là:", "options": {"A": "1111 1000 0001 1000", "B": "1111 1000 0001 0111", "C": "1111 1101 0000 0000", "D": "0000 0111 1110 1000"}, "answer": "A"}, {"id": 86, "q": "Trong Python, dãy giá trị [3, 6, 3, 8, 'An', 'D:\\myfile.txt'] là gì?", "options": {"A": "1 bộ giá trị (tuple)", "B": "1 tập hợp (set)", "C": "1 từ điển (dictionary)", "D": "1 danh sách (list)"}, "answer": "D"}, {"id": 87, "q": "Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh định nghĩa hàm lũy thừa def magic(x, y=2): return x**y , với x=3, y=4 , thực hiện gọi magic(y, x) .", "options": {"A": "Kết quả gọi hàm magic(x,y)= 81.", "B": "Kết quả gọi hàm magic(x,y)= 9.", "C": "Kết quả gọi hàm magic(x,y)= 16.", "D": "Kết quả gọi hàm magic(x,y)= 64."}, "answer": "D"}, {"id": 88, "q": "Đổi số nhị phân 1111111101101010 thành số bát phân có kết quả là:", "options": {"A": "FFA6", "B": "177552", "C": "FF6A", "D": "65386"}, "answer": "B"}, {"id": 89, "q": "Cho biết kết quả khi thực hiện đoạn lệnh: A=(\"KTTX\", 'NM CNTT', \"Chieu T3\", 22, 12, 2024); print(A[1:3])", "options": {"A": "('KTTX', 'NM CNTT', 'Chieu T3')", "B": "('NM CNTT', 'Chieu T3')", "C": "(22, 12, 2024)", "D": "Đoạn code bị lỗi."}, "answer": "B"}, {"id": 90, "q": "Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh: for i in range(2024, 2030): if (i%2==0) and (i%3==0): print(i, end=\" \")", "options": {"A": "2026 2028.", "B": "2028 2030.", "C": "2028.", "D": "2030."}, "answer": "C"}, {"id": 91, "q": "1 biến (variable) trong Python là:", "options": {"A": "một cái tên có giá trị thay đổi và kiểu dữ liệu cố định.", "B": "một cái tên có giá trị và kiểu dữ liệu thay đổi.", "C": "một cái tên có giá trị cố định và kiểu dữ liệu thay đổi.", "D": "một cái tên có giá trị cố định và kiểu dữ liệu cố định."}, "answer": "B"}, {"id": 92, "q": "Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh nhập a=2, b=4 bằng input() rồi kiểm tra if (a < b): print(a, \"lớn hơn\", b) else: print(a, \"nhỏ hơn\", b) .", "options": {"A": "4 lớn hơn 2.", "B": "2 lớn hơn 4.", "C": "4 nhỏ hơn 2.", "D": "2 nhỏ hơn 4."}, "answer": "B"}, {"id": 93, "q": "Một giải thuật tốt không có tính chất nào sau đây?", "options": {"A": "Được viết bằng Python.", "B": "Chính xác.", "C": "Hiệu quả.", "D": "Kết thúc."}, "answer": "A"}, {"id": 94, "q": "Địa chỉ IPv4 có độ dài bao nhiêu byte?", "options": {"A": "16", "B": "6", "C": "4", "D": "8"}, "answer": "C"}, {"id": 95, "q": "Phát biểu nào sau đây về ngành công nghệ thông tin (CNTT) là đúng?", "options": {"A": "CNTT là ngành học về phát triển phần mềm máy tính.", "B": "CNTT là một ngành học rất rộng, bao gồm nhiều lĩnh vực khác nhau như sửa chữa máy tính, sửa chữa máy in, sửa chữa phần mềm, phát triển phần mềm.", "C": "CNTT là một ngành học rất rộng, bao gồm nhiều lĩnh vực khác nhau như phần cứng, phần mềm, mạng và an toàn thông tin, truyền thông đa phương tiện.", "D": "CNTT là ngành học về sửa chữa phần cứng máy tính."}, "answer": "C"}, {"id": 96, "q": "Công việc của kỹ sư kiểm thử phần mềm là gì?", "options": {"A": "Chạy thử phần mềm nhằm sửa lỗi về thiết kế, phát triển và vận hành phần mềm.", "B": "Chạy thử phần mềm nhằm vá lỗi về thiết kế, phát triển và vận hành phần mềm.", "C": "Chạy thử phần mềm nhằm tìm lỗi về thiết kế, phát triển và vận hành phần mềm.", "D": "Kiểm tra và sửa lỗi về thiết kế, phát triển và vận hành phần mềm."}, "answer": "C"}, {"id": 97, "q": "Để làm kiểm thử phần mềm thì phải có khả năng về:", "options": {"A": "phân tích và tư duy logic, thông thạo ít nhất 1 ngôn ngữ lập trình.", "B": "phân tích và tư duy logic, thông thạo ít nhất 1 phần mềm lập trình.", "C": "phân tích và tư duy logic, học giỏi tất cả các ngôn ngữ lập trình.", "D": "phân tích và tư duy logic, học giỏi tất cả các môn về lập trình."}, "answer": "A"}, {"id": 98, "q": "Tốc độ của máy tính được đo bằng đơn vị gì?", "options": {"A": "Giga hertz (GHz)", "B": "Byte (B).", "C": "Giga byte (GB).", "D": "Hertz (Hz)."}, "answer": "A"}, {"id": 99, "q": "Đơn vị đo thông tin nhỏ nhất là:", "options": {"A": "giga byte", "B": "mega byte.", "C": "byte.", "D": "bit."}, "answer": "D"}, {"id": 100, "q": "Chọn 1 định nghĩa đúng nhất về chuyển đổi số trong các định nghĩa bên dưới:", "options": {"A": "Là quá trình con người thay đổi cách sống, cách làm việc và phương thức sản xuất với các công nghệ số.", "B": "Là quá trình con người thay đổi cách sống, cách làm việc và phương thức sản xuất bằng cách sử dụng Internet và Email.", "C": "Là việc sử dụng Email để giao tiếp.", "D": "Là việc sử dụng Internet để làm việc."}, "answer": "A"}, {"id": 101, "q": "Sử dụng giải thuật tìm kiếm tuần tự khi nào?", "options": {"A": "Tìm 1 số nguyên trong dãy số nguyên.", "B": "Tìm 1 ký tự trong dãy ký tự.", "C": "Tìm 1 giá trị trong dãy các giá trị chưa được sắp xếp thứ tự.", "D": "Tìm 1 giá trị trong dãy các giá trị đã được sắp xếp thứ tự."}, "answer": "C"}, {"id": 102, "q": "Máy tính ở thế hệ thứ tư sử dụng công nghệ gì?", "options": {"A": "Transistor.", "B": "Mạch tích hợp.", "C": "Ống chân không.", "D": "Bộ vi xử lý."}, "answer": "D"}, {"id": 103, "q": "Cho biết kết quả khi thực hiện đoạn lệnh sau: j = [] for i in range(2025, 2027): j.append(i) print(j)", "options": {"A": "[2025]", "B": "[2027]", "C": "[2025, 2026]", "D": "[2026, 2027]"}, "answer": "C"}, {"id": 104, "q": "Kết quả đổi số 1001,11 trong hệ nhị phân sang hệ thập phân là:", "options": {"A": "9,75", "B": "9,57", "C": "9,125", "D": "9,512"}, "answer": "A"}, {"id": 105, "q": "Cho biết kết quả hiển thị ra màn hình sau khi thực hiện khối lệnh sau: KTCN = {1: \"Công nghệ thông tin\", 2: \"Công nghệ thông tin\"} KTCN[2] = \"CNTT\" print(KTCN)", "options": {"A": "KTCN", "B": "{1: 'Công nghệ thông tin', 2: 'CNTT'}", "C": "[1: 'Công nghệ thông tin', 2: 'CNTT']", "D": "Đoạn code bị lỗi."}, "answer": "B"}, {"id": 106, "q": "Cho biết kết quả sau khi thực hiện đoạn lệnh sau: A=[28, 11, 2025]; print(A[-1])", "options": {"A": "[28]", "B": "[2025]", "C": "[28, 11]", "D": "[11, 2025]"}, "answer": "B"}, {"id": 107, "q": "Cho biết kết quả sau khi thực hiện đoạn lệnh sau: S=set([1, 2, 3, 5, 4, 3, 2]); print(len(S))", "options": {"A": "4", "B": "5", "C": "6", "D": "7"}, "answer": "B"}, {"id": 108, "q": "Cho biết kết quả hiển thị ra màn hình sau khi thực hiện khối lệnh sau: for item in [1,3,5,8]: print(item, end=\" \")", "options": {"A": "3 5 8", "B": "1 3 5", "C": "1 3 5 8", "D": "1, 3, 5, 8"}, "answer": "C"}, {"id": 109, "q": "Cho biết biến n='5' thuộc kiểu dữ liệu nào?", "options": {"A": "int", "B": "string", "C": "number", "D": "float"}, "answer": "B"}, {"id": 110, "q": "Python là:", "options": {"A": "ngôn ngữ lập trình dạng biên dịch.", "B": "ngôn ngữ lập trình dạng vừa biên dịch vừa thông dịch.", "C": "ngôn ngữ lập trình dạng thông dịch.", "D": "ngôn ngữ lập trình dạng cấp thấp."}, "answer": "C"}, {"id": 111, "q": "Cho biết kết quả sau khi thực hiện đoạn lệnh sau: def find(x, a, n): found = False i = 0 while (i < n) and not found: if a[i] == x: found = True i = i + 1 return found a = [2, 6, 3, 8] x = 6 print(find(x, a, 4))", "options": {"A": "False", "B": "True", "C": "0", "D": "1"}, "answer": "B"}, {"id": 112, "q": "Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh sau: S=0; for i in range(1, 10): S=S+i; print(S)", "options": {"A": "45.", "B": "46.", "C": "25", "D": "55"}, "answer": "A"}, {"id": 113, "q": "Chọn định nghĩa đúng nhất về máy tính?", "options": {"A": "Là thiết bị giúp con người đưa ra các quyết định nhanh chóng và chính xác trong các tình huống cần xử lý các tính toán phức tạp trước khi đưa ra quyết định.", "B": "Là thiết bị giúp con người tiết kiệm được rất nhiều tiền của và công sức trong thực hiện các công việc hằng ngày.", "C": "Là một thiết bị phổ biến và quan trọng của thời đại hiện đại hóa.", "D": "Là một thiết bị điện tử dùng để thực hiện các tính toán và thao tác điều khiển ở dạng logic hoặc số học."}, "answer": "D"}, {"id": 114, "q": "Địa chỉ IPv6 bao gồm bao nhiêu byte?", "options": {"A": "16", "B": "6", "C": "4", "D": "8"}, "answer": "A"}, {"id": 115, "q": "Đặc điểm nào là đúng cho trình thông dịch?", "options": {"A": "Dịch và thực thi từng lệnh.", "B": "Dịch toàn bộ chương trình rồi mới thực thi kết quả.", "C": "Tùy trường hợp mà 1 trong 2 phương pháp trên sẽ được chọn lựa.", "D": "Tất cả đều đúng."}, "answer": "A"}, {"id": 116, "q": "Nhiệm vụ chính của lập trình viên là gì?", "options": {"A": "Dùng thử và tìm lỗi của phần mềm.", "B": "Thiết kế, thẩm định kiến trúc phần mềm.", "C": "Thiết kế, xây dựng và bảo trì phần mềm.", "D": "Lập kế hoạch cho dự án phần mềm."}, "answer": "C"}, {"id": 117, "q": "Khi nào thì sử dụng giải thuật tìm kiếm nhị phân?", "options": {"A": "Tìm số nguyên trong danh sách các số nguyên.", "B": "Tìm kiếm ký tự trong chuỗi ký tự.", "C": "Tìm giá trị trong dãy giá trị đã được sắp thứ tự.", "D": "Tìm giá trị trong dãy giá trị chưa được sắp thứ tự."}, "answer": "C"}, {"id": 118, "q": "Cung cấp dịch vụ cấp phát bộ nhớ là chức năng của:", "options": {"A": "Phần mềm ứng dụng.", "B": "Trình thông dịch.", "C": "Trình biên dịch.", "D": "Hệ điều hành."}, "answer": "D"}, {"id": 119, "q": "Chọn 1 định nghĩa đúng nhất về chuyển đổi số:", "options": {"A": "Là quá trình và chiến lược nâng cấp hệ thống CNTT và truyền thông để thay đổi cách thức tổ chức, hoạt động, văn hóa, cách phục vụ của doanh nghiệp.", "B": "Là quá trình thay đổi cách sử dụng văn bản bằng giấy bằng văn bản trên máy tính.", "C": "Là quá trình thay đổi cách sử dụng thư bằng giấy bằng thư điện tử.", "D": "Là quá trình thay đổi Internet 3G bằng Internet 4G và 5G."}, "answer": "A"}, {"id": 120, "q": "Máy tính ở thế hệ thứ nhất sử dụng công nghệ gì?", "options": {"A": "Sử dụng công nghệ transistor.", "B": "Sử dụng công nghệ mạch tích hợp.", "C": "Sử dụng công nghệ ống chân không.", "D": "Sử dụng công nghệ bộ vi xử lý."}, "answer": "C"}, {"id": 121, "q": "Một sinh viên vừa mới tốt nghiệp ngành CNTT có thể làm được việc gì?", "options": {"A": "Lập trình viên, kiểm thử phần mềm.", "B": "Lập trình viên, thiết kế phần mềm.", "C": "Thiết kế phần mềm.", "D": "Lập trình viên, kiến trúc sư phần mềm."}, "answer": "A"}, {"id": 122, "q": "Cá nhân, đơn vị nào tham gia vào chuyển đổi số quốc gia?", "options": {"A": "Cơ quan nhà nước, doanh nghiệp tư nhân.", "B": "Cơ quan nhà nước, mọi công dân.", "C": "Cơ quan nhà nước, doanh nghiệp tư nhân, mọi công dân.", "D": "Cơ quan nhà nước, doanh nghiệp tư nhân, mọi công dân đủ 18 tuổi."}, "answer": "C"}, {"id": 123, "q": "Cho biết kết quả sau khi thực hiện dòng lệnh sau: print(\"Vi du \", %3.14999)", "options": {"A": "Vi du 3.14", "B": "Vi du 3.15", "C": "Vi du 3.14999", "D": "Dòng lệnh bị lỗi"}, "answer": "D"}, {"id": 124, "q": "Kết quả đổi số 5,375 trong hệ thập phân sang hệ nhị phân là:", "options": {"A": "101,101", "B": "101,110", "C": "101,111", "D": "101,011"}, "answer": "D"}, {"id": 125, "q": "Kết quả đổi số nhị phân 1010101011111111 sang hệ thập lục phân là:", "options": {"A": "FFAA", "B": "43775", "C": "57734", "D": "AAFF"}, "answer": "D"}, {"id": 126, "q": "Trong Python, dãy giá trị [3, 6, 3, 8, 'An', 'D:\\myfile.txt'] là gì?", "options": {"A": "1 bộ giá trị (tuple)", "B": "1 tập hợp (set)", "C": "1 từ điển (dictionary)", "D": "1 danh sách (list)"}, "answer": "D"}, {"id": 127, "q": "Cho biết kết quả sau khi thực hiện đoạn lệnh sau: x=10; y=5.5; z=x+' '+y", "options": {"A": "z=15", "B": "Đoạn chương trình bị lỗi.", "C": "z=15.5", "D": "z=16"}, "answer": "B"}, {"id": 128, "q": "Đối với số nhị phân, bit bên phải nhất là bit có trọng số lớn nhất.", "options": {"A": "Đúng.", "B": "Sai."}, "answer": "B"}, {"id": 129, "q": "Cho biết kết quả sau khi thực hiện đoạn lệnh sau: i = 1 while (True): if (i > 7): break i += 1 print(i)", "options": {"A": "1", "B": "7", "C": "8", "D": "9"}, "answer": "C"}, {"id": 130, "q": "Cho biết kết quả sau khi thực hiện đoạn lệnh sau: a=['KTCN', 'KT-L', 'NN-CNTP', 'SP- KHCB']; print(a[-2:])", "options": {"A": "['KTCN', 'KT-L']", "B": "['NN-CNTP', 'SP-KHCB']", "C": "['KTCN', 'KT-L', 'NN-CNTP', 'SP-KHCB']", "D": "Đoạn lệnh bị lỗi."}, "answer": "B"}, {"id": 131, "q": "1 biến (variable) trong Python là:", "options": {"A": "một cái tên có giá trị thay đổi và kiểu dữ liệu cố định.", "B": "một cái tên có giá trị và kiểu dữ liệu thay đổi.", "C": "một cái tên có giá trị cố định và kiểu dữ liệu thay đổi.", "D": "một cái tên có giá trị cố định và kiểu dữ liệu cố định."}, "answer": "B"}, {"id": 132, "q": "Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh sau: s=0; for i in range(1,5): s=s+i; print(s)", "options": {"A": "10.", "B": "9.", "C": "15.", "D": "0"}, "answer": "A"}];
+let exam=[],answers={},index=0,timeLeft=1800,tick=null;
+const CODE_Q={"64": ["Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh sau:", "for item in [1,3,5,8]:\n    print(item, end=\" \")"], "70": ["Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh sau:", "for i in range(2020, 2025):\n    if (i%4==0) and (i%100!=0):\n        print(i, end=\" \")"], "72": ["Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh tính lũy thừa xy: gọi magic(3, 4) và in:", "print(\"Kết quả gọi hàm magic(x,y)=\", magic(x,y))"], "83": ["Cho biết kết quả sau khi thực hiện đoạn lệnh sau:", "name=\"Gook lucks\"\nnote='you!'\nprint(name + \" to \" + note)"], "87": ["Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh định nghĩa hàm lũy thừa sau, với x=3, y=4, thực hiện gọi magic(y, x):", "def magic(x, y=2):\n    return x**y"], "89": ["Cho biết kết quả sau khi thực hiện đoạn lệnh sau:", "A=(\"KTTX\", 'NM CNTT', \"Chieu T3\", 22, 12, 2024)\nprint(A[1:3])"], "90": ["Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh sau:", "for i in range(2024, 2030):\n    if (i%2==0) and (i%3==0):\n        print(i, end=\" \")"], "92": ["Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh: nhập a=2, b=4 bằng input() rồi kiểm tra:", "if (a < b):\n    print(a, \"lớn hơn\", b)\nelse:\n    print(a, \"nhỏ hơn\", b)"], "103": ["Cho biết kết quả sau khi thực hiện đoạn lệnh sau:", "j = []\nfor i in range(2025, 2027):\n    j.append(i)\nprint(j)"], "105": ["Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh sau:", "KTCN = {1: \"Công nghệ thông tin\", 2: \"Công nghệ thông tin\"}\nKTCN[2] = \"CNTT\"\nprint(KTCN)"], "106": ["Cho biết kết quả sau khi thực hiện đoạn lệnh sau:", "A=[28, 11, 2025]\nprint(A[-1])"], "107": ["Cho biết kết quả sau khi thực hiện đoạn lệnh sau:", "S=set([1, 2, 3, 5, 4, 3, 2])\nprint(len(S))"], "108": ["Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh sau:", "for item in [1,3,5,8]:\n    print(item, end=\" \")"], "111": ["Cho biết kết quả sau khi thực hiện đoạn lệnh sau:", "def find(x, a, n):\n    found = False\n    i = 0\n    while (i < n) and not found:\n        if a[i] == x:\n            found = True\n        i = i + 1\n    return found\n\na = [2, 6, 3, 8]\nx = 6\nprint(find(x, a, 4))"], "112": ["Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh sau:", "S=0\nfor i in range(1, 10):\n    S=S+i\nprint(S)"], "123": ["Cho biết kết quả sau khi thực hiện dòng lệnh sau:", "print(\"Vi du \", %3.14999)"], "127": ["Cho biết kết quả sau khi thực hiện đoạn lệnh sau:", "x=10\ny=5.5\nz=x+' '+y"], "129": ["Cho biết kết quả sau khi thực hiện đoạn lệnh sau:", "i = 1\nwhile (True):\n    if (i > 7):\n        break\n    i += 1\nprint(i)"], "130": ["Cho biết kết quả sau khi thực hiện đoạn lệnh sau:", "a=['KTCN', 'KT-L', 'NN-CNTP', 'SP- KHCB']\nprint(a[-2:])"], "132": ["Cho biết kết quả hiển thị ra màn hình sau khi Python chạy khối lệnh sau:", "s=0\nfor i in range(1,5):\n    s=s+i\nprint(s)"]};
+function qText(q){const c=CODE_Q[q.id];return c?esc(c[0])+'<pre class="qcode"><code>'+esc(c[1])+'</code></pre>':esc(q.q)}
+function resetJump(){document.getElementById('jumpInput').value='';document.getElementById('jumpMsg').textContent=''}
+function goToQuestion(){const i=document.getElementById('jumpInput'),msg=document.getElementById('jumpMsg'),n=parseInt(i.value,10);if(!QUESTIONS.some(q=>q.id===n)){msg.textContent='Nhập số từ 1 đến '+QUESTIONS.length;return}msg.textContent='';const search=document.getElementById('search');if(!document.getElementById('q-'+n)){search.value='';renderReview()}i.blur();const card=document.getElementById('q-'+n);card.scrollIntoView({block:'start'});card.classList.add('jumped');setTimeout(()=>card.classList.remove('jumped'),1800)}
+function show(id){const target=document.getElementById(id);if(!target)return;document.querySelectorAll('.section').forEach(x=>x.classList.remove('active'));target.classList.add('active');const quick=document.getElementById('quickScroll');quick.classList.toggle('visible',id==='review');if(id==='review'){document.getElementById('search').value='';resetJump();renderReview();requestAnimationFrame(updateDragScrollbar);}window.scrollTo({top:0,behavior:'instant'});if(id==='history')renderHistory();if(id==='home')updateHistorySummary();}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderReview(){let term=(document.getElementById('search')?.value||'').toLocaleLowerCase('vi');let list=QUESTIONS.filter(q=>(q.q+' '+Object.values(q.options).join(' ')).toLocaleLowerCase('vi').includes(term));document.getElementById('reviewCount').textContent=`Hiển thị ${list.length}/${QUESTIONS.length} câu`;document.getElementById('reviewList').innerHTML=list.map(q=>`<article class="paper" id="q-${q.id}"><div class="qhead"><span class="qnum">Câu ${q.id}</span><div class="qtitle">${qText(q)}</div></div><div class="opts">${Object.entries(q.options).map(([k,v])=>`<div class="opt ${k===q.answer?'correct':''}"><b>${k}.</b>${esc(v)} ${k===q.answer?'✓':''}</div>`).join('')}</div><div class="explain">Đáp án đúng: ${q.answer}</div></article>`).join('');}
+function buildAnswerGrid(){document.getElementById('answerGrid').innerHTML=QUESTIONS.map(q=>`<div class="answercell">${q.id}. ${q.answer}</div>`).join('')}
+function openActionConfirm(title,desc,yesText,onYes,eyebrow='XÁC NHẬN'){const layer=document.getElementById('actionConfirm');document.getElementById('actionConfirmEyebrow').textContent=eyebrow;document.getElementById('actionConfirmTitle').textContent=title;document.getElementById('actionConfirmText').textContent=desc;const yes=document.getElementById('actionConfirmYes');yes.textContent=yesText;yes.onclick=()=>{closeActionConfirm();onYes();};layer.classList.add('visible');document.body.style.overflow='hidden';}
+function closeActionConfirm(){document.getElementById('actionConfirm').classList.remove('visible');document.body.style.overflow='';}
+function openStartConfirm(){openActionConfirm('Bạn muốn thi thử?','Bài thi gồm 20 câu hỏi được chọn ngẫu nhiên. Thời gian làm bài là 30 phút và đồng hồ sẽ bắt đầu ngay khi bạn xác nhận.','Bắt đầu thi',()=>startExam(true),'BẮT ĐẦU BÀI THI');}
+function confirmLeaveExam(){openActionConfirm('Bạn muốn rời phòng thi?','Nếu rời bây giờ, bài làm hiện tại sẽ không được chấm điểm.','Rời phòng thi',()=>{clearInterval(tick);tick=null;show('home');},'XÁC NHẬN RỜI THI');}
+function confirmSubmitExam(){if(!tick)return;openActionConfirm('Bạn chắc chắn muốn nộp bài?','Sau khi nộp, bạn sẽ không thể thay đổi câu trả lời. Hệ thống sẽ chấm điểm và hiển thị đáp án.','Nộp bài',()=>submitExam(true),'XÁC NHẬN NỘP BÀI');}
+function updateDragScrollbar(){const track=document.getElementById('quickScroll'),thumb=document.getElementById('quickScrollThumb');if(!track||!thumb||!track.classList.contains('visible'))return;const trackH=track.clientHeight,docH=document.documentElement.scrollHeight,viewH=window.innerHeight,maxScroll=Math.max(1,docH-viewH);const thumbH=Math.max(38,trackH*Math.min(1,viewH/docH));const maxTop=Math.max(0,trackH-thumbH);const top=maxScroll?window.scrollY/maxScroll*maxTop:0;thumb.style.height=thumbH+'px';thumb.style.transform=`translateY(${top}px)`;thumb.setAttribute('aria-valuenow',String(Math.round(window.scrollY/maxScroll*100)||0));}
+(function initDragScrollbar(){
+const track=document.getElementById('quickScroll'),thumb=document.getElementById('quickScrollThumb');
+if(!track||!thumb)return;
+let dragging=false;
+function scrollFromPointer(y){
+ const rect=track.getBoundingClientRect(),thumbH=thumb.offsetHeight;
+ const maxTop=Math.max(1,rect.height-thumbH);
+ const top=Math.max(0,Math.min(maxTop,y-rect.top-thumbH/2));
+ const maxScroll=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+ window.scrollTo({top:top/maxTop*maxScroll,left:0,behavior:'instant'});
+ updateDragScrollbar();
+}
+track.addEventListener('pointerdown',e=>{
+ if(!track.classList.contains('visible'))return;
+ dragging=true;
+ track.setPointerCapture(e.pointerId);
+ scrollFromPointer(e.clientY);
+ e.preventDefault();
+});
+track.addEventListener('pointermove',e=>{
+ if(!dragging)return;
+ scrollFromPointer(e.clientY);
+ e.preventDefault();
+});
+function stopDrag(){dragging=false;}
+track.addEventListener('pointerup',stopDrag);
+track.addEventListener('pointercancel',stopDrag);
+thumb.addEventListener('keydown',e=>{
+ if(e.key==='ArrowDown'||e.key==='PageDown'){window.scrollBy({top:window.innerHeight*.8,behavior:'instant'});e.preventDefault();}
+ if(e.key==='ArrowUp'||e.key==='PageUp'){window.scrollBy({top:-window.innerHeight*.8,behavior:'instant'});e.preventDefault();}
+});
+window.addEventListener('scroll',updateDragScrollbar,{passive:true});window.addEventListener('resize',updateDragScrollbar);})();
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeActionConfirm();});
+document.getElementById('actionConfirm').addEventListener('click',e=>{if(e.target.id==='actionConfirm')closeActionConfirm();});
+function startExam(confirmed=false){if(!confirmed){openStartConfirm();return;}exam=[...QUESTIONS].sort(()=>Math.random()-.5).slice(0,20);answers={};index=0;timeLeft=1800;clearInterval(tick);show('exam');drawExam();updateTimer();tick=setInterval(()=>{timeLeft--;updateTimer();if(timeLeft<=0)submitExam(true)},1000)}
+function updateTimer(){let m=Math.floor(timeLeft/60),s=timeLeft%60;document.getElementById('timer').textContent=`${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;document.getElementById('timer').style.color=timeLeft<300?'#d84949':'#e47b24'}
+function drawExam(){let q=exam[index];document.getElementById('examMeta').textContent=`Câu ${index+1}/20 • Đã chọn ${Object.keys(answers).length}/20`;document.getElementById('bar').style.width=((index+1)/20*100)+'%';document.getElementById('examQuestion').innerHTML=`<div class="qhead"><span class="qnum">Câu ${index+1}</span><div class="qtitle">${qText(q)}</div></div><div style="margin:18px 0 0 48px">${Object.entries(q.options).map(([k,v])=>`<button class="examopt ${answers[q.id]===k?'selected':''}" onclick="choose('${k}')"><b>${k}.</b> ${esc(v)}</button>`).join('')}</div>`;document.getElementById('prev').disabled=index===0;document.getElementById('next').textContent=index===19?'Xem lại câu đầu':'Câu tiếp →'}
+function choose(k){answers[exam[index].id]=k;drawExam()}
+function move(d){index=(index+d+20)%20;drawExam()}
+function submitExam(auto=false){if(!tick&&document.getElementById('result').classList.contains('active'))return;clearInterval(tick);tick=null;let correct=exam.filter(q=>answers[q.id]===q.answer).length;saveAttempt(correct);renderResultCard(correct);document.getElementById('resultReview').innerHTML=exam.map((q,i)=>`<article class="paper"><div class="qhead"><span class="qnum">Câu ${i+1}</span><div class="qtitle">${qText(q)}</div></div><div class="opts">${Object.entries(q.options).map(([k,v])=>{const picked=answers[q.id]===k;const isCorrect=k===q.answer;const cls=isCorrect?'correct':(picked?'wrong':'');const note=isCorrect?'✓ ĐÁP ÁN ĐÚNG':(picked?'✕ ĐÁP ÁN BẠN CHỌN':'');const label=picked?'<span class="picked-label">ĐÁP ÁN BẠN CHỌN</span>':'';return `<div class="opt ${cls}">${label}<b>${k}.</b>${esc(v)} ${note}</div>`}).join('')}</div></article>`).join('');show('result')}
+buildAnswerGrid();
+</script><script>
+const HKEY='studyhub_history_v1';
+function loadHistory(){try{const v=JSON.parse(localStorage.getItem(HKEY)||'[]');return Array.isArray(v)?v:[]}catch(e){return[]}}
+function saveHistory(l){try{localStorage.setItem(HKEY,JSON.stringify(l))}catch(e){}}
+function saveAttempt(correct){const l=loadHistory();l.unshift({t:Date.now(),correct:correct,total:exam.length,used:Math.min(1800,Math.max(0,1800-timeLeft)),ids:exam.map(q=>q.id),picked:Object.assign({},answers)});saveHistory(l.slice(0,50));}
+function fmtDate(t){const d=new Date(t);return d.toLocaleDateString('vi-VN')+' • '+d.toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'})}
+function fmtUsed(sec){return Math.floor(sec/60)+' phút '+String(sec%60).padStart(2,'0')+' giây'}
+function scoreOf(a){return (a.correct/a.total*10)}
+function scoreTier(a){const v=scoreOf(a);return v>=8?'hi-good':(v>=5?'hi-mid':'hi-low')}
+function updateHistorySummary(){const el=document.getElementById('historySummary');if(!el)return;const l=loadHistory();if(!l.length){el.textContent='Chưa có bài thi nào. Làm bài thi thử để lưu kết quả tại đây.';return}const a=l[0];el.textContent=l.length+' bài thi • Gần nhất: '+a.correct+'/'+a.total+' câu đúng ('+scoreOf(a).toFixed(1)+'/10)'}
+function renderHistory(){const box=document.getElementById('historyList');const l=loadHistory();document.getElementById('clearHistory').style.display=l.length?'':'none';if(!l.length){box.innerHTML='<div class="paper hist-empty"><b>Chưa có lịch sử thi</b><p class="muted">Sau khi nộp bài thi thử, điểm số và các đáp án bạn đã chọn sẽ được lưu tại đây.</p></div>';return}box.innerHTML=l.map((a,i)=>'<button type="button" class="hist-item" onclick="openAttempt('+i+')"><span class="hist-score '+scoreTier(a)+'"><b>'+a.correct+'/'+a.total+'</b><small>'+scoreOf(a).toFixed(1)+' điểm</small></span><span class="hist-info"><b>Bài thi lần '+(l.length-i)+'</b><small>'+fmtDate(a.t)+' • Thời gian làm: '+fmtUsed(a.used)+'</small></span><span class="hist-go" aria-hidden="true">Xem đáp án →</span></button>').join('')}
+function openAttempt(i){const a=loadHistory()[i];if(!a)return;const byId=new Map(QUESTIONS.map(q=>[q.id,q]));const qs=a.ids.map(id=>byId.get(id)).filter(Boolean);const skipped=qs.filter(q=>!a.picked[q.id]).length;const head='<div class="paper result hist-summary"><div class="result-mark">KẾT QUẢ BÀI THI</div><div class="score">'+a.correct+'/'+a.total+'</div><p class="muted">'+fmtDate(a.t)+' • Điểm '+scoreOf(a).toFixed(1)+'/10 • Thời gian làm '+fmtUsed(a.used)+(skipped?' • Bỏ trống '+skipped+' câu':'')+'</p></div>';const body=qs.map((q,n)=>'<article class="paper"><div class="qhead"><span class="qnum">Câu '+(n+1)+'</span><div class="qtitle">'+qText(q)+'</div></div><div class="opts">'+Object.entries(q.options).map(([k,v])=>{const picked=a.picked[q.id]===k,ok=k===q.answer;const cls=ok?'correct':(picked?'wrong':'');const note=ok?(picked?'✓ BẠN CHỌN ĐÚNG':'✓ ĐÁP ÁN ĐÚNG'):(picked?'✕ BẠN ĐÃ CHỌN':'');return '<div class="opt '+cls+'"><b>'+k+'.</b>'+esc(v)+' '+note+'</div>'}).join('')+'</div>'+(a.picked[q.id]?'':'<div class="skip-note">Bạn chưa trả lời câu này</div>')+'</article>').join('');document.getElementById('historyDetailBody').innerHTML=head+body;show('historyDetail')}
+function confirmClearHistory(){openActionConfirm('Xóa toàn bộ lịch sử thi?','Tất cả điểm số và đáp án đã lưu sẽ bị xóa và không thể khôi phục.','Xóa lịch sử',()=>{saveHistory([]);renderHistory();updateHistorySummary()},'XÁC NHẬN XÓA')}
+updateHistorySummary();
+</script>
+<script>
+const BGKEY='studyhub_bg_v1';
+const THEMES=[{"id": "paper", "name": "Trời quang", "prev": "linear-gradient(160deg,#f6fbff,#cfe5fa 60%,#a9d0f5)", "color": "#eaf3fc"}, {"id": "sky", "name": "Trời xanh mây", "prev": "linear-gradient(180deg,#4aa8f6,#9bd3fb 60%,#e3f3ff)", "color": "#8fcbf8"}, {"id": "pastel", "name": "Mây hồng", "prev": "linear-gradient(160deg,#efe0ff,#ffd9ec 55%,#ffeacc)", "color": "#f3e8ff"}, {"id": "galaxy", "name": "Ngân hà", "prev": "linear-gradient(160deg,#07061c,#2a1470 60%,#7a45e8)", "color": "#07061c"}, {"id": "nebula", "name": "Tinh vân", "prev": "linear-gradient(135deg,#1a0a40,#c2307f 55%,#3a6cff)", "color": "#0a0524"}, {"id": "starry", "name": "Đêm sao", "prev": "linear-gradient(160deg,#020b2a,#123a85 70%,#f4e7a8)", "color": "#020b2a"}, {"id": "meteor", "name": "Sao băng", "prev": "linear-gradient(160deg,#040d1c,#0b3a5e 65%,#43d4ff)", "color": "#040d1c"}, {"id": "aurora", "name": "Cực quang", "prev": "linear-gradient(135deg,#0a2a3c,#0d8f78 40%,#6a4ae8 80%,#c050f0)", "color": "#04101f"}, {"id": "matrix", "name": "Ma trận", "prev": "linear-gradient(135deg,#010b05,#04301a 70%,#0a5a30)", "color": "#010b05"}, {"id": "carbon", "name": "Carbon", "prev": "linear-gradient(160deg,#0d0f13,#262b35 60%,#d04a3a)", "color": "#0d0f13"}, {"id": "s-red", "name": "Trời đỏ hoàng hôn", "color": "#f4707a", "prev": "radial-gradient(520px 420px at 85% 8%,rgba(255,170,110,.55),transparent 65%),radial-gradient(700px 500px at 0% 45%,rgba(255,90,120,.55),transparent 65%),linear-gradient(175deg,#ee5a6f,#ff8c82 45%,#ffc3a8 75%,#ffe6d6)"}, {"id": "s-gold", "name": "Trời nắng vàng", "color": "#ffc94a", "prev": "radial-gradient(560px 460px at 80% 6%,rgba(255,205,60,.55),transparent 65%),radial-gradient(700px 500px at 0% 60%,rgba(255,160,60,.45),transparent 65%),linear-gradient(175deg,#ffb826,#ffd45c 45%,#ffeaa0 75%,#fff7d8)"}, {"id": "s-purple", "name": "Trời tím mộng mơ", "color": "#a98ae8", "prev": "radial-gradient(700px 500px at 15% 5%,rgba(225,130,235,.55),transparent 65%),radial-gradient(700px 500px at 100% 40%,rgba(120,130,255,.55),transparent 65%),linear-gradient(175deg,#9a78e6,#bda2f2 45%,#e0cffc 75%,#f6efff)"}, {"id": "s-pink", "name": "Trời hồng kẹo ngọt", "color": "#ff9fc6", "prev": "radial-gradient(520px 420px at 85% 10%,rgba(255,150,130,.45),transparent 65%),radial-gradient(700px 500px at 0% 55%,rgba(210,150,255,.55),transparent 65%),linear-gradient(175deg,#ff85b8,#ffacd0 45%,#ffd3e6 75%,#fff0f6)"}, {"id": "s-mint", "name": "Trời xanh ngọc", "color": "#6fd8cf", "prev": "radial-gradient(700px 500px at 15% 6%,rgba(130,225,160,.55),transparent 65%),radial-gradient(700px 500px at 100% 55%,rgba(90,170,255,.5),transparent 65%),linear-gradient(175deg,#45c8c4,#83ded3 45%,#c4f2e4 75%,#eefcf6)"}, {"id": "n-red", "name": "Ngân hà đỏ", "color": "#1c0510", "prev": "linear-gradient(118deg,transparent 28%,rgba(255,130,120,.22) 50%,transparent 72%),radial-gradient(700px 500px at 80% 8%,rgba(230,40,80,.5),transparent 65%),radial-gradient(820px 560px at 5% 92%,rgba(255,110,60,.34),transparent 65%),linear-gradient(175deg,#14030c,#3a0a1e 55%,#1c0510)"}, {"id": "n-gold", "name": "Đêm sao vàng", "color": "#141033", "prev": "radial-gradient(700px 500px at 82% 16%,rgba(255,190,70,.38),transparent 65%),radial-gradient(900px 500px at 10% 100%,rgba(255,150,60,.32),transparent 65%),linear-gradient(175deg,#0b0a26,#1d1745 55%,#3a2436)"}, {"id": "n-purple", "name": "Tinh vân tím", "color": "#14062e", "prev": "radial-gradient(700px 500px at 18% 22%,rgba(190,60,255,.52),transparent 65%),radial-gradient(700px 500px at 90% 48%,rgba(90,70,255,.48),transparent 65%),radial-gradient(820px 560px at 30% 95%,rgba(255,90,220,.34),transparent 65%),linear-gradient(175deg,#0d0422,#220a4c 55%,#10052a)"}, {"id": "n-pink", "name": "Ngân hà hồng", "color": "#23092a", "prev": "linear-gradient(118deg,transparent 28%,rgba(255,170,220,.26) 50%,transparent 72%),radial-gradient(700px 500px at 85% 6%,rgba(255,70,160,.48),transparent 65%),radial-gradient(820px 560px at 0% 85%,rgba(170,80,255,.42),transparent 65%),linear-gradient(175deg,#19061f,#45103f 55%,#200826)"}, {"id": "n-meteor", "name": "Sao băng tím hồng", "color": "#160a38", "prev": "radial-gradient(700px 500px at 75% 5%,rgba(255,110,200,.45),transparent 65%),radial-gradient(820px 560px at 10% 70%,rgba(100,100,255,.45),transparent 65%),linear-gradient(175deg,#0e0828,#261256 55%,#451a52)"}];
+function applyBg(id,save){const t=THEMES.find(x=>x.id===id)||THEMES[0];document.documentElement.setAttribute('data-bg',t.id);const m=document.getElementById('metaTheme');if(m)m.setAttribute('content',t.color);document.querySelectorAll('#themeGrid .swatch').forEach(b=>{const on=b.dataset.id===t.id;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false')});if(save){try{localStorage.setItem(BGKEY,t.id)}catch(e){}}}
+function buildThemePanel(){const g=document.getElementById('themeGrid');g.innerHTML=THEMES.map(t=>'<button type="button" class="swatch" data-id="'+t.id+'" aria-pressed="false"><span class="sw-prev" style="background:'+t.prev+'"></span><span class="sw-name">'+t.name+'</span></button>').join('');g.addEventListener('click',e=>{const b=e.target.closest('.swatch');if(b){applyBg(b.dataset.id,true);setThemePanel(false);showSaved()}})}
+let savedTimer;
+function showSaved(){let t=document.getElementById('savedToast');if(!t){t=document.createElement('div');t.id='savedToast';t.setAttribute('role','status');t.textContent='✓ Đã lưu hình nền';document.body.appendChild(t)}t.classList.add('show');clearTimeout(savedTimer);savedTimer=setTimeout(()=>t.classList.remove('show'),1800)}
+function setThemePanel(open){const p=document.getElementById('themePanel'),b=document.getElementById('themeBtn');p.classList.toggle('open',open);b.setAttribute('aria-expanded',open?'true':'false')}
+(function(){buildThemePanel();let saved=null;try{saved=localStorage.getItem(BGKEY)}catch(e){}applyBg(saved||'paper',false);
+const btn=document.getElementById('themeBtn'),panel=document.getElementById('themePanel');
+btn.addEventListener('click',e=>{e.stopPropagation();setThemePanel(!panel.classList.contains('open'))});
+document.getElementById('themeClose').addEventListener('click',()=>setThemePanel(false));
+document.addEventListener('click',e=>{if(panel.classList.contains('open')&&!panel.contains(e.target)&&!btn.contains(e.target))setThemePanel(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setThemePanel(false)});})();
+</script>
+<script>
+function fmtScore(v){return Number.isInteger(v)?String(v):v.toFixed(1)}
+function renderResultCard(correct){
+ const total=exam.length||20,blank=exam.filter(q=>!answers[q.id]).length,wrong=Math.max(0,total-correct-blank),score=correct/total*10;
+ const good=score>=5,card=document.getElementById('resultCard');
+ card.setAttribute('data-tier',good?'good':'low');
+ document.getElementById('rcTitleText').textContent=score>=8?'Xuất sắc!':(good?'Đạt yêu cầu':'Điểm thấp – cần ôn tập thêm');
+ document.getElementById('rcCorrect').textContent=correct;
+ document.getElementById('rcWrong').textContent=wrong;
+ document.getElementById('rcBlank').textContent=blank;
+ document.getElementById('rcSkipBox').style.display=blank?'':'none';
+ document.getElementById('rcLine').textContent='Đúng '+correct+'/'+total+' câu';
+ const pct=Math.round(correct/total*100);
+ document.getElementById('rcPct').textContent=pct+'%';
+ document.getElementById('rcBar').style.width=pct+'%';
+ const ring=document.getElementById('rcRing'),num=document.getElementById('rcScore');
+ ring.setAttribute('aria-label',fmtScore(score)+' điểm trên thang 10');
+ const still=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+ if(still){ring.style.setProperty('--p',score*10);num.textContent=fmtScore(score);return}
+ ring.style.setProperty('--p',0);num.textContent='0';
+ let st=null;const dur=900;
+ function step(ts){if(st===null)st=ts;const k=Math.min(1,(ts-st)/dur),e=1-Math.pow(1-k,3);
+  ring.style.setProperty('--p',(score*10*e).toFixed(2));
+  num.textContent=k>=1?fmtScore(score):fmtScore(Math.round(score*e*2)/2);
+  if(k<1)requestAnimationFrame(step)}
+ requestAnimationFrame(step);
+}
+</script>
+<script>
+/* nút lùi của điện thoại: về trang trước thay vì thoát web */
+(function(){
+const DEPTH={sanh:0,home:1,lt:1,on:2,bai1:3,review:2,exam:2,result:2,history:2,board:2,historyDetail:3};
+const UP={home:'sanh',lt:'sanh',on:'lt',bai1:'on',historyDetail:'history'};
+const current=()=>document.querySelector('.section.active').id;
+let have=0,skip=false;
+history.replaceState({d:0},'');
+function sync(){
+  const want=DEPTH[current()]||0;
+  while(have<want)history.pushState({d:++have},'');
+  if(have>want){skip=true;const n=want-have;have=want;history.go(n)}
+}
+const baseShow=window.show;
+window.show=function(id){baseShow(id);sync()};
+window.addEventListener('popstate',e=>{
+  have=(e.state&&e.state.d)||0;
+  if(skip){skip=false;sync();return}
+  const panel=document.getElementById('themePanel'),dialog=document.getElementById('actionConfirm'),now=current();
+  if(dialog.classList.contains('visible')){closeActionConfirm();sync()}
+  else if(panel.classList.contains('open')){setThemePanel(false);sync()}
+  else if(now==='exam'){sync();confirmLeaveExam()}
+  else if(now!=='sanh')show(UP[now]||'home');
+});
+})();
+</script>
+<style id="review-filter">
+button.rc-stat{font:inherit;color:inherit;text-align:left;cursor:pointer}
+button.rc-stat:hover:not(:disabled){filter:brightness(.97)}
+button.rc-stat:disabled{opacity:.5;cursor:default}
+button.rc-stat[aria-pressed="true"]{box-shadow:0 0 0 3px #2878e8}
+button.rc-stat:focus-visible,.check-cell:focus-visible{outline:3px solid #75b9ff;outline-offset:3px}
+.rc-hint{margin:8px 0 0;font-size:13px;color:var(--muted)}
+.filter-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:16px 0 0;padding:10px 14px;border-radius:12px;background:#fff;color:#16304a;font-weight:700}
+.filter-bar[hidden],.review-list [hidden]{display:none}
+.review-list{scroll-margin-top:90px}
+#next.dim{opacity:.4;filter:saturate(.45) brightness(.9);box-shadow:none}
+.check-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:16px 0}
+.check-cell{height:44px;border-radius:10px;border:1px solid #c5d3e3;background:transparent;color:#16304a;font:inherit;font-weight:700;cursor:pointer}
+.check-cell.done{background:#16a36a;border-color:#16a36a;color:#fff}
+#checkLayer .confirm-panel{max-height:90vh;overflow:auto}
+#checkClose{width:100%}
+</style>
+<div class="confirm-layer" id="checkLayer" role="dialog" aria-modal="true" aria-labelledby="checkTitle">
+<div class="confirm-panel"><h3 id="checkTitle">Kiểm tra bài làm</h3><p id="checkText"></p><div class="check-grid" id="checkGrid"></div>
+<button type="button" class="btn" id="checkClose" onclick="closeCheck()">Đóng</button></div></div>
+<script>
+const KIND_NAME={ok:'câu đúng',bad:'câu sai',skip:'câu bỏ trống'};
+function kindOf(q,picked){return !picked[q.id]?'skip':(picked[q.id]===q.answer?'ok':'bad')}
+function reviewHTML(qs,picked){
+ return '<div class="filter-bar" hidden><span></span><button type="button" class="btn">Xem tất cả</button></div><div class="review-list">'+qs.map((q,i)=>{
+  const mine=picked[q.id];
+  return '<article class="paper" data-kind="'+kindOf(q,picked)+'"><div class="qhead"><span class="qnum">Câu '+(i+1)+'</span><div class="qtitle">'+qText(q)+'</div></div><div class="opts">'+Object.entries(q.options).map(([k,v])=>{
+   const p=mine===k,ok=k===q.answer;
+   return '<div class="opt '+(ok?'correct':(p?'wrong':''))+'">'+(p?'<span class="picked-label">ĐÁP ÁN BẠN CHỌN</span>':'')+'<b>'+k+'.</b>'+esc(v)+' '+(ok?'✓ ĐÁP ÁN ĐÚNG':(p?'✕ ĐÁP ÁN BẠN CHỌN':''))+'</div>'}).join('')+'</div>'+(mine?'':'<div class="skip-note">Bạn chưa trả lời câu này</div>')+'</article>'}).join('')+'</div>';
+}
+/* 3 ô thống kê -> nút lọc */
+function wireStats(card,area){
+ const bar=area.querySelector('.filter-bar'),list=area.querySelector('.review-list');
+ const btns=[...card.querySelectorAll('.rc-stat')].map(old=>{
+  const b=document.createElement('button');b.type='button';b.className=old.className;if(old.id)b.id=old.id;b.innerHTML=old.innerHTML;old.replaceWith(b);return b});
+ let cur=null;
+ function set(kind){
+  cur=kind;
+  list.querySelectorAll('article').forEach(a=>a.hidden=!!kind&&a.dataset.kind!==kind);
+  btns.forEach(b=>b.setAttribute('aria-pressed',String(b.classList.contains(kind))));
+  bar.hidden=!kind;
+  if(kind){bar.firstChild.textContent='Đang xem '+list.querySelectorAll('article:not([hidden])').length+' '+KIND_NAME[kind];bar.scrollIntoView({behavior:'smooth',block:'center'})}
+ }
+ btns.forEach(b=>{const k=['ok','bad','skip'].find(x=>b.classList.contains(x));b.style.display='';b.disabled=b.querySelector('b').textContent==='0';b.setAttribute('aria-pressed','false');b.onclick=()=>set(cur===k?null:k)});
+ bar.querySelector('button').onclick=()=>set(null);
+ let hint=card.querySelector('.rc-hint');
+ if(!hint){hint=document.createElement('p');hint.className='rc-hint';hint.textContent='Nhấn vào từng ô để xem các câu tương ứng.';card.querySelector('.rc-stats').after(hint)}
+}
+submitExam=function(auto=false){
+ if(!tick&&document.getElementById('result').classList.contains('active'))return;
+ clearInterval(tick);tick=null;closeCheck();
+ const correct=exam.filter(q=>answers[q.id]===q.answer).length;
+ saveAttempt(correct);renderResultCard(correct);
+ const area=document.getElementById('resultReview');area.innerHTML=reviewHTML(exam,answers);
+ wireStats(document.getElementById('resultCard'),area);show('result');
+};
+openAttempt=function(i){
+ const a=loadHistory()[i];if(!a)return;
+ const byId=new Map(QUESTIONS.map(q=>[q.id,q]));
+ const savedOptions=new Map((a.optionSets||[]).map(x=>[x.id,x]));
+ const qs=a.ids.map(id=>{const base=byId.get(id),saved=savedOptions.get(id);return base?(saved?{...base,options:saved.options,answer:saved.answer}:base):null}).filter(Boolean);
+ const n={ok:0,bad:0,skip:0};qs.forEach(q=>n[kindOf(q,a.picked)]++);
+ const card=document.getElementById('resultCard').cloneNode(true),score=scoreOf(a),good=score>=5,pct=Math.round(a.correct/a.total*100);
+ const $=id=>card.querySelector('#'+id);
+ card.setAttribute('data-tier',good?'good':'low');
+ $('rcTitleText').textContent=score>=8?'Xuất sắc!':(good?'Đạt yêu cầu':'Điểm thấp – cần ôn tập thêm');
+ $('rcCorrect').textContent=n.ok;$('rcWrong').textContent=n.bad;$('rcBlank').textContent=n.skip;
+ $('rcLine').textContent='Đúng '+a.correct+'/'+a.total+' câu';$('rcPct').textContent=pct+'%';$('rcBar').style.width=pct+'%';
+ $('rcRing').style.setProperty('--p',score*10);$('rcRing').setAttribute('aria-label',fmtScore(score)+' điểm trên thang 10');$('rcScore').textContent=fmtScore(score);
+ card.querySelector('.result-mark').textContent='KẾT QUẢ BÀI THI';
+ card.querySelector('.rc-actions').remove();
+ [card,...card.querySelectorAll('[id]')].forEach(e=>e.removeAttribute('id'));
+ const body=document.getElementById('historyDetailBody');
+ body.innerHTML='<p class="muted">'+fmtDate(a.t)+' • Thời gian làm '+fmtUsed(a.used)+'</p>';
+ const area=document.createElement('div');area.innerHTML=reviewHTML(qs,a.picked);
+ body.append(card,area);wireStats(card,area);show('historyDetail');
+};
+/* Câu tiếp mờ/sáng, câu 20 = Kiểm tra */
+const baseDraw=drawExam;
+drawExam=function(){
+ baseDraw();
+ const b=document.getElementById('next'),last=index===19;
+ b.textContent=last?'Kiểm tra':'Câu tiếp →';
+ b.classList.toggle('dim',!last&&!answers[exam[index].id]);
+ b.onclick=last?openCheck:()=>move(1);
+};
+document.getElementById('next').removeAttribute('onclick');
+function openCheck(){
+ const grid=document.getElementById('checkGrid');
+ grid.innerHTML=exam.map((q,i)=>'<button type="button" class="check-cell'+(answers[q.id]?' done':'')+'" aria-label="Câu '+(i+1)+(answers[q.id]?', đã chọn':', chưa chọn')+'">'+(i+1)+'</button>').join('');
+ [...grid.children].forEach((c,i)=>c.onclick=()=>{index=i;closeCheck();drawExam()});
+ document.getElementById('checkText').textContent='Đã chọn '+exam.filter(q=>answers[q.id]).length+'/20 câu. Nhấn vào số để quay lại câu đó.';
+ document.getElementById('checkLayer').classList.add('visible');document.body.style.overflow='hidden';
+}
+function closeCheck(){const l=document.getElementById('checkLayer');if(l.classList.contains('visible')){l.classList.remove('visible');document.body.style.overflow=''}}
+/* nút lùi điện thoại đóng bảng kiểm tra trước */
+const baseLeave=confirmLeaveExam;
+confirmLeaveExam=function(){if(document.getElementById('checkLayer').classList.contains('visible'))closeCheck();else baseLeave()};
+</script>
+<style id="name-time">
+.home-name{width:max-content;max-width:100%;margin:8px auto 0;padding:4px 14px;border-radius:99px;background:#fff;color:#16304a;border:1px solid #d5e3f2;font-size:13px;font-weight:700;overflow-wrap:anywhere;text-align:center}
+.home-name:empty{display:none}
+#setupLayer .confirm-panel{max-height:90vh;overflow:auto}
+#setupLayer label{display:block;margin:14px 0 6px;font-weight:700;font-size:14px;color:#16304a}
+#setupLayer input{box-sizing:border-box;width:100%;height:46px;padding:0 12px;border:1px solid #c5d3e3;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:#16304a}
+.time-picks{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:8px}
+.time-picks button{height:40px;border-radius:10px;border:1px solid #c5d3e3;background:#fff;color:#16304a;font:inherit;font-weight:700;cursor:pointer}
+.time-picks button[aria-pressed="true"]{background:#2878e8;border-color:#2878e8;color:#fff}
+#setupMsg{min-height:20px;margin:8px 0;color:#c93a3a;font-size:13px}
+</style>
+<div class="confirm-layer" id="setupLayer" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
+<div class="confirm-panel"><h3 id="setupTitle">Bạn muốn thi thử?</h3><p>Bài thi gồm 20 câu hỏi được chọn ngẫu nhiên.</p>
+<div id="nameRow"><label for="nameInput">Tên của bạn</label><input id="nameInput" maxlength="30" autocomplete="name"></div>
+<label for="minInput">Thời gian thi (phút)</label><div class="time-picks" id="timePicks"></div>
+<input id="minInput" type="number" inputmode="numeric" min="1" max="180" step="1">
+<div id="setupMsg" role="alert"></div>
+<div class="confirm-buttons"><button type="button" class="btn" onclick="closeSetup()">Để sau</button><button type="button" class="btn primary" id="setupGo">Bắt đầu thi</button></div></div></div>
+<script>
+const NKEY='studyhub_name';
+let examSeconds=1800,userName='';
+try{userName=localStorage.getItem(NKEY)||''}catch(e){}
+const nameTag=document.createElement('div');nameTag.className='home-name';
+document.querySelector('.home-history').append(nameTag);nameTag.textContent=userName;
+const minInput=document.getElementById('minInput'),picks=document.getElementById('timePicks');
+function markPick(){[...picks.children].forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===minInput.value)))}
+[1,5,10,15,30].forEach(m=>{const b=document.createElement('button');b.type='button';b.textContent=m;b.onclick=()=>{minInput.value=m;markPick()};picks.append(b)});
+minInput.oninput=markPick;
+openStartConfirm=function(){
+ document.getElementById('nameRow').hidden=!!userName;
+ minInput.value=30;markPick();document.getElementById('setupMsg').textContent='';
+ document.getElementById('setupLayer').classList.add('visible');document.body.style.overflow='hidden';
+};
+function closeSetup(){const l=document.getElementById('setupLayer');if(l.classList.contains('visible')){l.classList.remove('visible');document.body.style.overflow=''}}
+document.getElementById('setupGo').onclick=()=>{
+ const msg=document.getElementById('setupMsg'),name=userName||document.getElementById('nameInput').value.trim(),m=Number(minInput.value);
+ if(!name){msg.textContent='Bạn nhập tên trước nhé.';return}
+ if(!Number.isInteger(m)||m<1||m>180){msg.textContent='Chọn số phút từ 1 đến 180.';return}
+ userName=name;try{localStorage.setItem(NKEY,name)}catch(e){}
+ nameTag.textContent=name;examSeconds=m*60;closeSetup();startExam(true);
+};
+function shuffleStudyHubOptions(question){
+ const entries=Object.entries(question.options);
+ for(let i=entries.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[entries[i],entries[j]]=[entries[j],entries[i]];}
+ const shuffledOptions={};let shuffledAnswer=question.answer;
+ entries.forEach(([oldKey,value],i)=>{const newKey=String.fromCharCode(65+i);shuffledOptions[newKey]=value;if(oldKey===question.answer)shuffledAnswer=newKey;});
+ return {...question,options:shuffledOptions,answer:shuffledAnswer};
+}
+startExam=function(confirmed=false){
+ if(!confirmed){openStartConfirm();return}
+ exam=[...QUESTIONS].sort(()=>Math.random()-.5).slice(0,20).map(shuffleStudyHubOptions);answers={};index=0;timeLeft=examSeconds;clearInterval(tick);show('exam');drawExam();updateTimer();
+ tick=setInterval(()=>{timeLeft--;updateTimer();if(timeLeft<=0)submitExam(true)},1000);
+};
+saveAttempt=function(correct){const l=loadHistory();l.unshift({t:Date.now(),correct:correct,total:exam.length,used:Math.min(examSeconds,Math.max(0,examSeconds-timeLeft)),ids:exam.map(q=>q.id),picked:Object.assign({},answers),optionSets:exam.map(q=>({id:q.id,options:q.options,answer:q.answer}))});saveHistory(l.slice(0,50))};
+const baseShowSetup=window.show;
+window.show=function(id){closeSetup();baseShowSetup(id)};
+</script>
+<style id="leaderboard">
+.board-open{display:flex;align-items:center;gap:14px;box-sizing:border-box;width:100%;max-width:900px;margin:26px auto 0;padding:16px 20px;border-radius:18px;border:1px solid #f0d58a;background:linear-gradient(135deg,#fffaf0,#ffefc2);color:#4a3600;font:inherit;text-align:left;cursor:pointer}
+.board-open b{display:block;font-size:18px}.board-open small{font-size:13.5px}.board-open i{font-style:normal;font-size:30px}
+.board-list{list-style:none;margin:0;padding:0}
+.board-row{display:flex;align-items:center;gap:12px;margin:10px 0;padding:12px 14px;border-radius:14px;background:#fff;color:#16304a;border:1px solid #dde8f4}
+.board-row.r1{border-color:#e7b93c;background:#fff8e3}.board-row.r2{border-color:#b4c0cf;background:#f5f7fa}.board-row.r3{border-color:#d9a077;background:#fff3eb}
+.board-rank{flex:none;min-width:54px;font-weight:800;font-size:15px}
+.board-who{flex:1;min-width:0;overflow-wrap:anywhere}.board-who b{display:block;font-size:16px}.board-who small{color:#667b90;font-size:13px}
+.board-score{flex:none;min-width:70px;padding:6px 10px;border-radius:10px;background:#1f5fc4;color:#fff;text-align:center}
+.board-score b{display:block;font-size:21px;line-height:1.2;font-variant-numeric:tabular-nums}.board-score small{font-size:11px}
+</style>
+<script>
+const BKEY='studyhub_board_v1';
+let board={};
+function saveBoard(){try{localStorage.setItem(BKEY,JSON.stringify(board))}catch(e){}}
+(function(){let raw=null;try{raw=localStorage.getItem(BKEY);if(raw)board=JSON.parse(raw)||{}}catch(e){}
+ const l=loadHistory();
+ if(!raw&&userName&&l.length){board[userName]={count:l.length,total:l.reduce((s,a)=>s+scoreOf(a),0)};saveBoard()}})();
+const baseSaveBoard=saveAttempt;
+saveAttempt=function(correct){
+ baseSaveBoard(correct);if(!userName)return;
+ const r=Object.hasOwn(board,userName)?board[userName]:{count:0,total:0};
+ r.count++;r.total+=correct/exam.length*10;board[userName]=r;saveBoard();
+};
+function renderBoard(){drawRows(Object.entries(board).sort((a,b)=>b[1].total-a[1].total||a[1].count-b[1].count))}
+function drawRows(rows){
+ document.getElementById('boardList').innerHTML=rows.length?'<ol class="board-list">'+rows.map(([n,r],i)=>'<li class="board-row r'+(i+1)+'"><span class="board-rank"><span class="rank-medal rank-'+(i+1)+'"><span class="rank-num">'+(i+1)+'</span></span></span><span class="board-who"><b>'+esc(n)+'</b><small>Đã thi '+r.count+' bài</small></span><span class="board-score"><b>'+fmtScore(Math.round(r.total*10)/10)+'</b><small>điểm</small></span></li>').join('')+'</ol>':'<div class="paper hist-empty"><b>Chưa có ai trên bảng</b><p class="muted">Thi một bài để có tên ở đây.</p></div>';
+}
+const baseShowBoard=window.show;
+window.show=function(id){if(id==='board')renderBoard();baseShowBoard(id)};
+</script>
+<script>
+/* ===== DÁN THÔNG TIN SUPABASE VÀO 2 DÒNG DƯỚI ===== */
+const SUPABASE_URL='https://nqiqujudmmwgwikfdxvu.supabase.co';   // Supabase project URL
+const SUPABASE_KEY='sb_publishable_mxmmzhHk5HbaSnpM6S_vtg_yOseiai9';   // Publishable key, KHÔNG dùng secret key
+/* ================================================== */
+const ONLINE=!!(SUPABASE_URL&&SUPABASE_KEY);
+function playerId(){
+ let id='';try{id=localStorage.getItem('studyhub_pid')||''}catch(e){}
+ if(!id){id=Date.now().toString(36)+Math.random().toString(36).slice(2,10);try{localStorage.setItem('studyhub_pid',id)}catch(e){}}
+ return id;
+}
+const PID=playerId();
+function api(path,opt={}){
+ return fetch(SUPABASE_URL.replace(/\/+$/,'')+'/rest/v1/'+path,{...opt,headers:{apikey:SUPABASE_KEY,'Content-Type':'application/json',...opt.headers}})
+  .then(async r=>{if(!r.ok){const detail=await r.text().catch(()=> '');throw new Error('HTTP '+r.status+(detail?' — '+detail:''));}return r});
+}
+/* gửi các bài trong lịch sử; bài đã gửi rồi thì máy chủ tự bỏ qua */
+function syncScores(){
+ const l=loadHistory();if(!ONLINE||!userName||!l.length)return Promise.resolve();
+ return api('quiz_scores?on_conflict=player_id,taken_at',{method:'POST',headers:{Prefer:'resolution=ignore-duplicates,return=minimal'},
+  body:JSON.stringify(l.map(a=>({player_id:PID,taken_at:a.t,name:userName,score:Math.round(scoreOf(a)*10)/10})))});
+}
+if(ONLINE){
+ let studyHubCloudError='';
+ const localRender=renderBoard;
+ const baseSync=saveAttempt;
+ saveAttempt=function(c){baseSync(c);syncScores().catch(e=>{studyHubCloudError=String(e&&e.message||e);console.error('StudyHub lưu điểm lỗi:',e)})};
+ renderBoard=function(){
+  const box=document.getElementById('boardList');box.innerHTML='<p class="muted">Đang tải bảng xếp hạng chung…</p>';
+  syncScores().then(()=>api('quiz_board?select=*&order=total.desc,count.asc&limit=100')).then(r=>r.json()).then(rows=>{
+   const mine=board;board=Object.create(null);
+   const list=rows.map(r=>[r.name,{count:Number(r.count),total:Number(r.total)}]);
+   drawRows(list);board=mine;
+   if(!rows.length) box.insertAdjacentHTML('afterbegin','<p class="muted">Bảng Supabase đang rỗng. Chưa ghi được bài thi nào lên máy chủ.</p>');
+  }).catch(e=>{
+   studyHubCloudError=String(e&&e.message||e);
+   console.error('StudyHub Supabase error:',e);
+   box.innerHTML='<div class="paper hist-empty"><b>Lỗi kết nối/lưu điểm Supabase</b><p class="muted" style="white-space:pre-wrap;overflow-wrap:anywhere">'+esc(studyHubCloudError)+'</p><p class="muted">Chụp thông báo này gửi cho ChatGPT để sửa đúng lỗi.</p></div>';
+  });
+ };
+ syncScores().catch(e=>console.warn(e));
+}
+</script>
+
+<style id="requested-ui-adjustments">
+/* Huy hiệu thứ hạng dạng vòng tròn: vàng / bạc / đồng */
+.board-rank{min-width:54px;display:flex;align-items:center;justify-content:flex-start}
+.rank-medal{position:relative;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;font-weight:900;font-size:17px;line-height:1;border:2px solid rgba(30,45,60,.12);box-shadow:inset 0 2px 3px rgba(255,255,255,.55),0 2px 5px rgba(20,35,55,.12)}
+.rank-num{position:relative;z-index:2}
+.rank-1{background:linear-gradient(145deg,#ffe98a,#f2bd24 70%,#d99a0b);color:#654500;border-color:#d99e14}
+.rank-1:before{content:"♛";position:absolute;left:50%;top:-22px;transform:translateX(-50%);font-size:19px;line-height:1;color:#f5c42e;text-shadow:0 1px 0 #8a5b00,0 2px 3px rgba(0,0,0,.25)}
+.rank-2{background:linear-gradient(145deg,#f4f6f8,#c8d0d9 72%,#aab4c0);color:#3d4854;border-color:#aeb8c3}
+.rank-2:before,.rank-2:after{content:"";position:absolute;top:-8px;width:9px;height:11px;border:3px solid #aeb8c3;border-bottom:0;border-radius:9px 9px 0 0}
+.rank-2:before{left:6px;transform:rotate(-32deg)}
+.rank-2:after{right:6px;transform:rotate(32deg)}
+.rank-3{background:linear-gradient(145deg,#e7b58e,#bd7949 72%,#99552f);color:#512b17;border-color:#a9673b}
+.rank-3:before{content:"";position:absolute;left:50%;top:-9px;transform:translateX(-50%) rotate(-8deg);width:10px;height:12px;border:3px solid #b8794c;border-bottom:0;border-radius:10px 10px 0 0}
+.rank-medal:not(.rank-1):not(.rank-2):not(.rank-3){background:#fff;color:#34495e;border-color:#d9e2ec;box-shadow:none}
+.board-row{min-height:66px}
+@media(max-width:700px){
+  /* Thu gọn hai thẻ đầu trang, giữ nguyên lớp neon-edge/neon-glow và animation */
+  .home-cards{gap:16px}
+  .home-action{min-height:168px;padding:17px 18px;border-radius:20px}
+  .neon-edge,.neon-glow{border-radius:20px}
+  .neon-edge:after{inset:3px;border-radius:17px}
+  .action-topline{width:34px;height:34px;margin-bottom:10px;border-radius:11px}
+  .action-topline:after{left:11px;top:8px}
+  .home-action.exam .action-topline:after{left:10px;top:9px}
+  .action-title{font-size:19px;margin-bottom:5px}
+  .action-desc{font-size:13.5px;line-height:1.45}
+  .home-action .pill{min-height:36px;margin-top:10px;padding:0 14px;font-size:13.5px}
+  .home-history{margin-top:16px}
+  .board-open{min-height:70px;padding:12px 16px}
+  .rank-medal{width:38px;height:38px;font-size:16px}
+  .rank-1:before{top:-20px;font-size:18px}
+}
+@media(max-width:380px){
+  .home-action{min-height:160px;padding:15px 16px}
+  .action-title{font-size:18px}
+  .action-desc{font-size:13px}
+  .home-action .pill{min-height:34px;margin-top:8px}
+}
+</style>
+
+
+<style id="result-layout-refinement">
+/* Header and score/statistics alignment on the result card */
+.result-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;margin-bottom:5px}
+.result-heading .result-mark{min-width:0}
+.result-back-top{flex:none;position:static;min-height:36px;padding:0 13px;border-radius:11px;white-space:nowrap;box-shadow:0 5px 14px rgba(0,0,0,.12)}
+.rc-title{margin-top:3px}
+.rc-stats-layout{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:18px}
+.rc-stats-layout .rc-stats{min-width:0}
+.rc-stats-layout .rc-ringwrap{align-self:center;justify-self:center;padding-top:0}
+@media(max-width:700px){
+ .result-heading{margin-bottom:5px}
+ .result-back-top{min-height:34px;padding:0 11px;font-size:13px}
+ .rc-title{margin:3px 0 10px}
+ .rc-stats-layout{grid-template-columns:minmax(0,1fr) 104px;gap:10px;align-items:center}
+ .rc-stats-layout .rc-stats{flex-direction:column;gap:8px}
+ .rc-stats-layout .rc-ringwrap{align-self:center;justify-self:center;gap:7px;padding:0}
+ .rc-stats-layout .rc-ring{width:96px;height:96px}
+ .rc-stats-layout .rc-ring-in{width:74px;height:74px}
+ .rc-stats-layout .rc-ring-in b{font-size:31px}
+ .rc-stats-layout .rc-ring-in span{font-size:12px}
+ .rc-stats-layout .rc-sub{font-size:10px;text-align:center}
+}
+@media(max-width:360px){
+ .rc-stats-layout{grid-template-columns:minmax(0,1fr) 88px;gap:7px}
+ .rc-stats-layout .rc-ring{width:82px;height:82px}
+ .rc-stats-layout .rc-ring-in{width:64px;height:64px}
+ .rc-stats-layout .rc-ring-in b{font-size:27px}
+ .result-back-top{font-size:12px;padding:0 9px}
+}
+</style>
+
+
+<style id="score-ring-centered-with-stat-boxes">
+/* Mobile: center the score ring against the three statistic boxes only */
+@media (max-width:700px){
+  .rc-stats-layout{
+    display:block !important;
+    position:relative !important;
+    min-height:0 !important;
+    padding-right:112px !important;
+    align-items:initial !important;
+  }
+  .rc-stats-layout .rc-stats{
+    display:flex !important;
+    flex-direction:column !important;
+    width:100% !important;
+    min-width:0 !important;
+    gap:8px !important;
+  }
+  .rc-stats-layout .rc-stat{
+    width:100% !important;
+    min-width:0 !important;
+    box-sizing:border-box !important;
+  }
+  .rc-stats-layout .rc-ringwrap{
+    position:absolute !important;
+    right:0 !important;
+    top:50% !important;
+    transform:translateY(-50%) !important;
+    width:102px !important;
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    justify-content:center !important;
+    gap:7px !important;
+    padding:0 !important;
+    margin:0 !important;
+  }
+  .rc-stats-layout .rc-ring{
+    width:92px !important;
+    height:92px !important;
+    flex:none !important;
+  }
+  .rc-stats-layout .rc-ring-in{
+    width:72px !important;
+    height:72px !important;
+  }
+  .rc-stats-layout .rc-ring-in b{font-size:30px !important}
+  .rc-stats-layout .rc-ring-in span{font-size:12px !important}
+  .rc-stats-layout .rc-sub{
+    font-size:10px !important;
+    line-height:1.2 !important;
+    text-align:center !important;
+  }
+}
+@media(max-width:360px){
+  .rc-stats-layout{padding-right:96px !important}
+  .rc-stats-layout .rc-ringwrap{width:88px !important}
+  .rc-stats-layout .rc-ring{width:80px !important;height:80px !important}
+  .rc-stats-layout .rc-ring-in{width:62px !important;height:62px !important}
+  .rc-stats-layout .rc-ring-in b{font-size:26px !important}
+}
+</style>
+
+</body></html>
